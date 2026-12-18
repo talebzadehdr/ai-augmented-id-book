@@ -1,0 +1,11 @@
+# Consolidated Prompt Bank & Model Logging Guide {#sec-prompt-bank}
+
+Every session uses a consistent five-tier scaffolding structure:
+- **Prompt 0 (Role Calibration):** Defines the LLM's pedagogical role and explicit human-veto boundaries.
+- **Prompt 1 (Classical Lens):** Extracts foundational assumptions from traditional instructional design readings.
+- **Prompt 2 (Contemporary/AI Lens):** Maps modern human–AI co-design affordances and failure modes.
+- **Prompt 3 (Paradigmatic Comparison):** Generates structured debate tables, matrices, or stress-test scenarios.
+- **Prompt 4 (Deliverable Synthesis):** Drafts the session artifact anchored in the team's target social studies lesson.
+
+## AI Model Logging Protocol
+Teams log four fields post-session: **Text Generation**, **Image Generation**, **Paid Tier**, and **Free Tier**.
