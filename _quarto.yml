@@ -16,7 +16,7 @@ book:
     - 04-concepts-and-causality.qmd
     - 05-evaluation-and-critique.qmd
     - 06-identity-and-dissemination.qmd
-    appendices:
+  appendices:
     - google-form-schema.qmd
     - prompt-bank.qmd
     - capstone-portfolio-guide.qmd
