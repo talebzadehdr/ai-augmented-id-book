@@ -1,0 +1,45 @@
+# Assessment Quality, Validity, Reliability, and Human Interpretive Authority
+
+> **Epistemic Status Note:** This chapter addresses measurement and evaluation concepts (*retrospectively articulated* where linked to course practices and *proposed for future testing* where formal psychometric extensions are discussed). It does not report unpublished student scores, reliability estimates, or Q1 manuscript analyses.
+
+## Constructive Alignment
+
+Instructional quality depends on coherence across design intentions and observable evidence rather than isolated item mechanics:
+
+- **Intended learning outcomes** specify the reasoning and disciplinary competencies targeted.
+- **Learning activities** create structured opportunities for inquiry and drafting.
+- **Assessment tasks** elicit evidence aligned with those outcomes.
+- **Evidence of learning** documents both process and product under clear boundaries.
+- **Feedback and revision** guide iterative improvement without reducing formative work to a single score.
+
+## Validity as an Evidence-Based Argument
+
+Validity is not a single coefficient or a static label attached to a test; it is an ongoing argument supported by multiple sources of evidence regarding the interpretations and uses of assessment results:
+
+- **Content and construct representation:** Does the task sample the intended domain without omitting core reasoning or adding irrelevant barriers?
+- **Response processes:** Do learners engage in the intended cognitive operations rather than superficial shortcuts?
+- **Consequences and fairness:** Are intended and unintended effects—including equity, access, and bias—examined?
+- **Contextual interpretation:** Are results read in light of instructional conditions, constraints, and institutional norms?
+
+## Reliability, Error, and Measurement Limits
+
+Reliability concerns consistency, yet consistency alone does not guarantee validity or pedagogical usefulness:
+
+| Concept | Scope / Question Addressed | Key Limitation / Caution |
+| :--- | :--- | :--- |
+| **Internal consistency** | Coherence among items within a scale | Cronbach's alpha is **not** proof of unidimensionality and is uninterpretable when total-score variance is zero. |
+| **Inter-rater reliability** | Consistency across independent evaluators | Raw percentage agreement is not sufficient; choice of statistic depends on scale, design, rater count, and missingness. |
+| **Test–retest stability** | Temporal consistency under comparable conditions | Sensitive to genuine learning, fatigue, and intervening instruction. |
+
+## Classical Test Theory (CTT) and Item Response Theory (IRT)
+
+Where psychometric analysis is appropriate in higher-education or research contexts:
+
+- **CTT** models observed scores as true score plus error, offering accessible item difficulty and discrimination indices when assumptions are met, though sample-dependent.
+- **IRT** models item response functions across latent traits and item parameters, supporting finer diagnostics under stricter sample and dimensionality requirements.
+
+Classroom formative tasks and capstone portfolios do **not** automatically require IRT; model selection must match data structure, sample size, and research purpose.
+
+## Human Interpretive Authority
+
+Automated tools and language models may assist with drafting rubrics, flagging structural anomalies, or organizing evidence, but they cannot exercise final interpretive authority. Qualified educators remain responsible for weighing learner reasoning, cultural and linguistic context, task ambiguity, and unintended consequences before any judgment is finalized.
