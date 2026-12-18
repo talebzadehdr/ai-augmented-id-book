@@ -1,0 +1,17 @@
+# Google Form Instrument Schema (Sessions 1–11) {#sec-form-schema}
+
+*Blank instrument schema only; no student responses, links, or Q1 dataset statistics are published.*
+
+| Session | Core Focus | Key Form Fields |
+| :--- | :--- | :--- |
+| **1** | Project Charter | Problem, goal, deliverable, success criteria, comparison poster, challenge, takeaway |
+| **2** | Learning Theories & AI | Selected theory, 3×100-word scenarios, Gagné vs. Molenaar poster, challenge, takeaway |
+| **3** | Problem Definition | Problem Profile, Sanders vs. Ifenthaler poster, challenge, takeaway |
+| **4** | Needs Assessment | Paradigm analysis, AI blind spots in crisis contexts, AI usage/failure note, poster, Needs Report & Solution Matrix, AI model logs |
+| **5** | Outcomes & Hardening | Debate poster, outcomes table, Bloom rationale, hardening steps, AI model logs |
+| **6** | Content Redesign | 3×5 matrix, Merrill/Reigeluth debate poster, TVDT rationale, VAK redesign, AI model logs |
+| **7** | Lesson Plan 1 (Concepts) | Prior guiding question, Lesson Plan 1, anti-cheating & negative-example guardrails, AI logs |
+| **8** | Lesson Plan 2 (Causality) | Prior guiding question, Lesson Plan 2, causal infographic, multi-layered causality mechanism, AI logs |
+| **9** | Lesson Plan 3 (HOTS) | Prior guiding question, Lesson Plan 3, 3×5 adaptation addendum, AI logs |
+| **10** | Evaluation & CAP | Prior guiding question, 4×4 rubric, blind peer-review report, AI logs |
+| **11** | Interactive Media | Four team roles, prior guiding question, clicking to deep interaction via feedback triad, design doc, prototype, 200-word build/test report, poster, AI logs |
