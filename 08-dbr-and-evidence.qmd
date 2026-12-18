@@ -1,0 +1,34 @@
+# From Educational Implementation to Methodological Knowledge: Research, Evidence, and Design Refinement
+
+> **Epistemic Status Note:** This chapter clarifies how instructional implementations can inform methodological scholarship without retroactively labeling the course as a formal Design-Based Research (DBR) study unless its actual design records and ethics approvals justify that claim. Unpublished student data and Q1 manuscript analyses remain strictly excluded.
+
+## Distinguishing Epistemic Tasks
+
+Scholarly rigor requires separating five distinct activities that are often conflated in educational technology reporting:
+
+1. **Describing an educational implementation:** Documenting schedules, roles, tools, and observed procedures.
+2. **Evaluating an instructional intervention:** Assessing alignment, feasibility, and bounded outcomes against explicit criteria.
+3. **Studying learning processes:** Examining how learners reason, revise, and collaborate over time.
+4. **Developing a methodological framework:** Articulating transferable protocols, decision gates, and documentation schemas.
+5. **Establishing evidence of effectiveness:** Testing causal or comparative claims with appropriate designs, controls, and sampling.
+
+## Implementation, Artifacts, and Reflective Redesign
+
+In a teaching-led setting, artifacts such as revised lesson outlines, peer-critique notes, and AI-interaction logs serve primarily as **records of design decisions** rather than standalone proof of learning gains. Iterative refinement works best when:
+
+- **Artifact analysis** separates surface formatting edits from substantive conceptual revisions.
+- **Formative evaluation** identifies ambiguities early without substituting automated scoring for human review.
+- **Reflective redesign** records why a modification was adopted, deferred, or rejected.
+
+## Research Questions, Evidence, and Limitations
+
+| Research Question (Illustrative) | Possible Evidence (Privacy-Safe) | Appropriate Analytical Approach | Main Limitation |
+| :--- | :--- | :--- | :--- |
+| How do teams document human overrides of AI drafts? | Anonymized/blank decision logs & revision notes | Qualitative content / thematic coding | Self-reporting bias; no causal claim |
+| Where do peer critiques expose alignment gaps? | Adjudication records & dispute resolutions | Case-based discourse or matrix analysis | Context-bound to local rubric |
+| Which prompts require frequent human adaptation? | Prompt-audit logs (excluding private data) | Pattern & failure-mode categorization | Model drift across versions/providers |
+| How does the protocol transfer across disciplines? | Multi-site adaptation reports | Comparative cross-case synthesis | Unequal institutional readiness |
+
+## Ethics, Boundaries, and Future Validation
+
+Any future DBR or empirical study built on this protocol requires explicit ethics review, informed consent, data minimization, and clear separation between open pedagogical instruments and restricted research datasets. Future validation should pair longitudinal artifact audits with independent outcome measures rather than relying on portfolio volume alone
