@@ -1,0 +1,26 @@
+# Transferability, Adaptation, and Institutional Implementation
+
+> **Epistemic Status Note:** This chapter outlines conditions for adapting the protocol beyond social studies teacher education (*proposed for future testing*). It does not claim universal applicability or guarantee equivalent outcomes across settings.
+
+## Reproducibility, Replication, Adaptation, and Transfer
+
+Clear scholarly reporting separates four related concepts:
+
+- **Reproducibility:** Another team can regenerate the same published documentation/build from the open files and schemas.
+- **Replication:** Another study repeats the procedure under comparable constraints to test stability.
+- **Adaptation:** Local educators modify prompts, rubrics, or timelines to fit curriculum and institutional realities.
+- **Transferability:** Core methodological principles—human authority, evidence-checked drafting, and transparent logs—remain informative in new domains.
+
+## Cross-Context Transferability Matrix
+
+| Context / Domain | Elements That Remain Stable | Elements Requiring Adaptation | Key Risk & Evaluation Need |
+| :--- | :--- | :--- | :--- |
+| **Science education** | Audit gates, decision routing, non-authoritative AI | Lab/inquiry evidence, empirical safety checks | Over-reliance on simulated data; verify lab integrity |
+| **Mathematics education** | Stepwise verification, revision logs | Proof/derivation checks, symbolic tooling | Confusing fluent steps with conceptual mastery |
+| **Language education** | Co-design transparency, formative critique | Genre norms, L1/L2 scaffolding, register | Flattening voice/idiom; audit cultural nuance |
+| **Teacher PD & higher ed** | Role rotation, non-graded critique, logs | Seminar pacing, workload balancing | Meeting fatigue; evaluate adoption & fidelity |
+| **Curriculum & assessment design** | Alignment checks, human veto gates | Standards mapping, local validity arguments | Treating rubrics as static across cohorts |
+
+## Institutional Readiness
+
+Before adopting the protocol at scale, institutions should verify staffing, LMS/repository access, accessibility support, privacy/consent rules, and faculty time for adjudication—without assuming software availability alone produces pedagogical quality.
