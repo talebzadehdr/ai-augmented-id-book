@@ -1,0 +1,48 @@
+# The AI-Augmented Instructional Design Framework: Architecture, Principles, and Decision Protocols
+
+> **Epistemic Status Note:** This chapter is *retrospectively articulated* from the course design records and *proposed for future testing* where methodological extensions are introduced. It does not claim empirical validation, causal learning gains, or universal generalizability. Any unverified cohort, roster, or technical detail is marked `[AUTHOR VERIFICATION REQUIRED]`.
+
+## Central Problem and Methodological Rationale
+
+Treating instructional design strictly as a linear production pipeline can struggle in AI-rich classrooms—not because classical models are universally obsolete, but because generative systems introduce non-determinism, hallucination, and shifting assumptions that static checklists rarely anticipate. Relying on large language models (LLMs) as shortcuts for lesson planning risks conflating **content generation** with **pedagogical decision-making**.
+
+In social studies teacher education, disciplinary framing, historical/causal interpretation, cultural sensitivity, and learner dignity cannot be delegated to probabilistic completion. A defensible framework must therefore protect:
+
+- **Teacher agency and interpretive authority:** Educators remain accountable for why a design exists and how it is judged.
+- **Contextual and disciplinary fidelity:** Curriculum choices must reflect local learners, institutional constraints, and contested social evidence.
+- **Learner agency:** AI should support inquiry and metacognition rather than bypassing student reasoning.
+
+## Operational Definition of AI-Augmented Instructional Design
+
+**AI-Augmented Instructional Design** is defined here as a human-governed, iterative design practice in which qualified educators and instructional teams use AI systems to expand option generation, drafting, and stress-testing while preserving formal authority over problem framing, theoretical alignment, evaluation, and release.
+
+| Dimension | Specification |
+| :--- | :--- |
+| **Unit of design** | Instructional sequence, lesson-design artifact, and accompanying learning scaffolds |
+| **Human actors** | Course instructor, teaching assistant (`[AUTHOR VERIFICATION REQUIRED]` for scope), and collaborative student teams |
+| **Role of AI systems** | Assistive generator, alternative-drafting aid, and critique simulator (non-authoritative) |
+| **Design activities** | Problem framing, theory selection, task drafting, auditing, peer review, and redesign |
+| **Decision structure** | Iterative human-in-the-loop governance with explicit veto and escalation gates |
+| **Expected outputs** | Versioned instructional artifacts, verification logs, and peer-adjudicated revisions |
+| **Feedback & revision** | Non-graded formative critique loops feeding targeted revisions |
+| **Human approval gates** | Required before adopting objectives, assessment criteria, cultural claims, or public/shared artifacts |
+
+**Distinction between assistance and authority:** AI *assistance* expands candidate formulations; AI *authority* would mean allowing model outputs to set goals, grade learners, or waive ethical boundaries. This framework strictly prohibits AI authority.
+
+## Conceptual Architecture
+
+The architecture below models AI-augmented instructional design as a **recursive, evidence-checked system** rather than a rigid one-way assembly line. Evaluation or peer critique may legitimately return a team to problem framing, needs analysis, or theoretical alignment.
+
+```mermaid
+flowchart TD
+    A[1. Learner & Contextual Evidence] --> B[2. Teacher Pedagogical Judgment]
+    C[3. Instructional Design Theory] --> B
+    B --> D[4. AI-Generated Suggestions]
+    D --> E[5. Human Evaluation & Modification]
+    E --> F[6. Peer Critique & Adjudication]
+    F --> G[7. Instructional Products]
+    G --> H[8. Assessment & Feedback]
+    H --> I[9. Reflective Redesign]
+    I -.-> A
+    I -.-> C
+    E -.-> A
