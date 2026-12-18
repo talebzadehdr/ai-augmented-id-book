@@ -1,0 +1,17 @@
+# Google Form Instrument Schema (Sessions 1–11) {#sec-form-schema}
+
+*Note: To protect participant privacy and preserve original data novelty for Q1 journal publication, this appendix documents only the blank instrument structure—zero student responses, links, or statistical aggregates are published.*
+
+| Session | Core Focus | Key Form Fields (excluding basic team/book/lesson ID) |
+| :--- | :--- | :--- |
+| **1** | Project Charter | Problem, goal, deliverable, success criteria, comparison poster, challenge, takeaway |
+| **2** | Learning Theories & AI | Selected theory, 3×100-word scenarios (behaviorism/cognitivism/constructivism), Gagné vs. Molenaar poster, challenge, takeaway |
+| **3** | Problem Definition | Problem Profile, Sanders vs. Ifenthaler poster, challenge, takeaway |
+| **4** | Needs Assessment | Paradigm analysis, AI blind spots in crisis contexts, AI usage/failure note, poster, Needs Report & Solution Matrix, AI model logs |
+| **5** | Outcomes & Hardening | Debate poster, traditional vs. AI-resilient outcomes, Bloom rationale, 3-step hardening, 5-column table, AI model logs |
+| **6** | Content Redesign | 3×5 matrix, Merrill/Reigeluth debate poster, TVDT failure rationale, VAK task redesign, local-context limits, AI model logs |
+| **7** | Lesson Plan 1 (Concepts) | Session 6 guiding question response, Tennyson vs. Jiang poster, Lesson Plan 1, anti-cheating & negative-example guardrails, AI logs |
+| **8** | Lesson Plan 2 (Causality) | Session 7 guiding question, authentic human move, 5-min podcast, Lesson Plan 2, causal infographic, multi-layered causality mechanism, AI logs |
+| **9** | Lesson Plan 3 (HOTS) | Session 8 guiding question, Tomlinson differentiation, AI scenario audit (Toolprint/Kokorova), LinkedIn poster, LP3 + 3×5 addendum, AI logs |
+| **10** | Evaluation & CAP | Session 9 guiding question, algorithmic-rubric critique, 4×4 rubric, blind peer-review report, paradigmatic poster, human vs. AI critique, AI logs |
+| **11** | Interactive Media | Four team roles, Session 10 guiding question, clicking → Deep Interaction via feedback triad, design doc, prototype, 200-word build/test report, poster, AI logs |
