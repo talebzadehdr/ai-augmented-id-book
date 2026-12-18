@@ -9,6 +9,8 @@ book:
   language: en
   chapters:
     - index.qmd
+    - 00b-framework.qmd
+    - 00c-operational-protocol.qmd
     - 00-protocol.qmd
     - 01-redefining-id.qmd
     - 02-problem-and-needs.qmd
@@ -16,10 +18,15 @@ book:
     - 04-concepts-and-causality.qmd
     - 05-evaluation-and-critique.qmd
     - 06-identity-and-dissemination.qmd
+    - 07-assessment-validity.qmd
+    - 08-dbr-and-evidence.qmd
+    - 09-transferability.qmd
   appendices:
     - google-form-schema.qmd
     - prompt-bank.qmd
     - capstone-portfolio-guide.qmd
+    - 10-toolkit-appendices.qmd
+    - references.qmd
 
 format:
   html:
