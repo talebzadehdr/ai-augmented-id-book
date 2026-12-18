@@ -1,0 +1,96 @@
+# Appendix Toolkit: Schemas, Decision Logs, Rubric, and Glossary
+
+> **Epistemic Status Note:** This appendix compiles operational schemas, checklists, and definitions derived from the course design records (*retrospectively articulated*) and proposed methodological extensions (*proposed for future testing*). Raw student responses, identifiable records, and unpublished Q1 analyses remain excluded.
+
+## Appendix A. Instrument and Documentation Schemas
+
+Use blank templates rather than publishing student submissions:
+
+| Stage / Record | Purpose | Required Blank Fields | Privacy / Verification Gate |
+| :--- | :--- | :--- | :--- |
+| Project selection | Scope & team roles | Course/section ID `[AUTHOR VERIFICATION REQUIRED]`, topic, constraints | Confirm syllabus fit |
+| Problem framing | Separate symptoms from causes | Observed issue, rival hypotheses, evidence vs. assumption tags | Instructor check |
+| Needs analysis | Document local conditions | Learner/setting notes, missing-data markers | No AI-fabricated profiles |
+| Theory selection | Anchor pedagogical logic | Selected theory, trade-offs, rationale | Alignment check |
+| Objective & content design | Align outcomes & sequence | Outcomes, content types, copyright status | Rights & clarity check |
+| Lesson & differentiation | Pacing & inclusive variants | Activities, roles, accessibility adjustments | Non-deficit check |
+| Assessment & peer review | Alignment & critique notes | Criteria, evidence, revision responses | No automated final scoring |
+| AI interaction log | Traceable model usage | Date, provider, model/version (or unrecorded), task, prompt ID, input source, output summary, decision, edits, verification | Exclude private/Q1 data |
+
+## Appendix B. Consolidated Prompt Bank Metadata
+
+Every prompt in the repository should record:
+
+- **Prompt ID & stage** (e.g., `P-OBJ-02`, linked to operational stages 1–11).
+- **Intended purpose & theoretical basis** (explicitly stating learning assumptions).
+- **Input requirements & expected output** (anonymized/blank context only).
+- **Human verification checklist & known limitations** (hallucination risks, bias checks, revision triggers).
+
+## Appendix C. Capstone Portfolio Specification
+
+Verify chapter counts and deliverables against the official course syllabus (`[AUTHOR VERIFICATION REQUIRED]`):
+
+- **Purpose & required content:** Traceable progression from problem framing to evaluated instructional design.
+- **Evidence & quality criteria:** Versioned drafts, audit notes, and peer-adjudication records; portfolios document design decisions, not proven learning gains.
+- **Revision & ethics requirements:** Documented responses to critique, copyright/licensing notes, and privacy sign-off.
+
+## Appendix D. Core Design Principles Checklist
+
+- [ ] Human pedagogical authority preserved (no unreviewed AI-authored lessons).
+- [ ] Contextual constraints and limits explicitly recorded.
+- [ ] Learning theory informs prompts and task structure.
+- [ ] Iterative revisions and rationales retained.
+- [ ] Claims separated from verified evidence.
+- [ ] Critical AI audit completed before adoption.
+- [ ] Provenance, logs, and publication boundaries documented.
+- [ ] Peer critique incorporated into revision history.
+
+## Appendix E. Human–AI Decision and Verification Templates
+
+| Decision | Entry Condition | Required Record |
+| :--- | :--- | :--- |
+| **Accept** | Accurate, aligned, and context-appropriate | Log ID, verifier, date |
+| **Adapt** | Usable core with targeted gaps | Record edits, rationale, re-check |
+| **Reject** | Inaccurate, misaligned, or unsafe | Discard output; note failure mode |
+| **Escalate** | Disputed fit, ethics, or policy risk | Route to instructor/specialist |
+
+## Appendix F. Peer Critique and Adjudication Templates
+
+- **Independent review & evidence record:** Strength, weakness, supporting evidence, proposed edit, clarifying question.
+- **Disagreement & adjudication log:** Criterion, competing interpretations, evidence examined, final decision, rationale (no blind averaging of discrepant scores).
+- **Revision log:** Artifact section, change made, status (`Implemented` / `Deferred` / `Rejected`).
+
+## Appendix G. Analytic Assessment Rubric (Adaptable)
+
+Weights are omitted intentionally; calibrate locally before any summative or research use:
+
+| Dimension | Limited | Developing | Proficient | Advanced |
+| :--- | :--- | :--- | :--- | :--- |
+| Theoretical & conceptual alignment | Disconnected or contradictory | Partial/implicit links | Coherent alignment | Explicit, critically justified alignment |
+| Problem framing & needs analysis | Unexamined assumptions | Surface symptoms only | Evidence-grounded framing | Nuanced context & rival hypotheses |
+| Objectives & instructional fit | Vague or misaligned | Uneven mapping | Clear, aligned outcomes | Rigorous, AI-resilient alignment |
+| Contextual & learner responsiveness | Ignores constraints/equity | Basic adaptations | Context-aware adjustments | Principled, inclusive differentiation |
+| Assessment & evidence alignment | Misaligned or unstated | Basic checks | Coherent formative/summative fit | Defensible validity argument |
+| Critical AI auditing & decisions | Unaudited AI output | Ad-hoc checks | Documented audit & routing | Rigorous verification & limits |
+| Coherence & usability | Fragmented or incomplete | Readable with gaps | Clear, usable package | Publication-ready, reproducible |
+
+## Appendix H. Implementation Readiness Checklist
+
+- [ ] Institutional authorization and syllabus alignment confirmed.
+- [ ] LMS/repository and backup workflows operational.
+- [ ] Accessibility, copyright, and privacy/consent rules verified.
+- [ ] Instructor and TA capacity allocated for review and adjudication.
+
+## Appendix I. Glossary
+
+- **AI-Augmented Instructional Design:** Human-governed iterative design using AI for drafting and stress-testing under explicit approval gates.
+- **Human–AI Co-Design:** Collaborative drafting where humans retain authority over goals, ethics, and final artifacts.
+- **Human Pedagogical Authority:** Educator accountability for instructional decisions, overrides, and release.
+- **Teacher Agency:** Capacity of educators to exercise informed, context-sensitive judgment.
+- **AI-Resilient Learning Outcomes:** Objectives requiring authentic reasoning and process evidence rather than unexamined output.
+- **Contextual Grounding:** Anchoring design in verified local learners, culture, and constraints.
+- **Peer Critique:** Structured, evidence-based review of artifacts by peers.
+- **Adjudication:** Formal resolution of conflicting judgments using evidence and criteria.
+- **Reflective Redesign:** Iterative revision informed by critique and documented limitations.
+- **Reproducibility:** Ability to regenerate documented outputs from open files and schemas.
+- **Transferability:** Degree to which principles adapt meaningfully to new settings.
