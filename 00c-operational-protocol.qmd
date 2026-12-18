@@ -1,0 +1,93 @@
+# Operational Protocol: From Instructional Problem to Evaluated Learning Design
+
+> **Epistemic Status Note:** This protocol provides a structured operational template (*retrospectively articulated* and *proposed for future testing* where expanded beyond the baseline course records). Local adaptation is mandatory, and empirical claims require independent evaluation.
+
+## Twelve-Part Stage Template
+
+Every stage in this protocol is designed to be documented consistently using twelve elements:
+
+1. Purpose
+2. Theoretical foundation
+3. Required inputs
+4. Human activities
+5. AI-supported activities
+6. Recommended prompts (reference IDs)
+7. Expected outputs
+8. Quality criteria
+9. Potential errors
+10. Human verification requirements
+11. Documentation requirements
+12. Conditions for revision or progression
+
+## Stage-by-Stage Operational Summary
+
+| Stage | Core Focus | Primary Inputs | Key Outputs | Mandatory Human Gate |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Context & project selection** | Curriculum, setting, team roles, scope | Syllabus, constraints `[AUTHOR VERIFICATION REQUIRED]` | Project charter | Feasibility & scope approval |
+| **2. Problem framing** | Symptoms vs. root causes, hypotheses | Context notes, observations | Problem statement | Evidence vs. assumption check |
+| **3. Contextual needs analysis** | Cognitive, affective, cultural, infra needs | Learner/setting brief | Needs summary (no fabricated traits) | Anti-fabrication verification |
+| **4. Learning theory selection** | Epistemic fit & trade-offs | Problem frame, theory options | Theory rationale | Alignment check |
+| **5. Objectives & outcomes** | Measurable, AI-resilient outcomes | Standards, prior drafts | Outcomes table | Anti-shortcut & validity check |
+| **6. Content analysis & sequencing** | Facts, concepts, principles, procedures | Topic materials, copyright status | Sequence map | Rights & fidelity check |
+| **7. Lesson & activity design** | Participation, inquiry, AI scaffolds | Objectives, sequence | Lesson plan draft | Agency & safety review |
+| **8. Differentiation & adaptation** | Accessibility, equity, local constraints | Draft plan, barrier notes | Adaptation addendum | Non-deficit check |
+| **9. Assessment design** | Alignment, fairness, limits | Outcomes, task drafts | Rubric / evidence plan | Anti-automation check |
+| **10. Peer critique & revision** | Evidence-based review & adjudication | Draft artifact, criteria | Revision & dispute log | Disagreement resolution |
+| **11. Portfolio & dissemination** | Archiving, privacy, attribution | Approved artifacts | Final package | Consent & Q1-boundary check |
+
+## Detailed Stage Protocols (1–11)
+
+### Stage 1. Context and Project Selection
+- **Purpose:** Establish instructional boundaries, team responsibilities, and realistic scope.
+- **Inputs & AI role:** Use AI only to summarize permitted curriculum notes or list candidate framing questions; keep team/roster verification in human hands.
+- **Verification & progression:** Confirm curriculum fit and institutional feasibility before drafting tasks.
+
+### Stage 2. Instructional Problem Framing
+- **Purpose:** Separate surface symptoms (e.g., low participation) from defensible instructional problems.
+- **Inputs & AI role:** AI may generate rival hypotheses; humans must separate observed evidence from assumptions.
+- **Verification & progression:** Reject problem statements that blame learners without evidence.
+
+### Stage 3. Contextual Needs Analysis
+- **Purpose:** Map cognitive, affective, social, cultural, and infrastructure conditions.
+- **Inputs & AI role:** Never let AI invent learner characteristics or demographic profiles; mark missing data explicitly.
+- **Verification & progression:** Proceed only after distinguishing stated needs, inferred needs, and unknowns.
+
+### Stage 4. Learning Theory Selection
+- **Purpose:** Anchor design choices in explicit learning assumptions and trade-offs.
+- **Inputs & AI role:** AI can compare candidate frameworks at a high level; instructors select the fit and document limits.
+- **Verification & progression:** Confirm that subsequent prompts reflect the chosen theory.
+
+### Stage 5. Learning Objectives and Outcomes
+- **Purpose:** Articulate observable outcomes and AI-resilient reasoning tasks.
+- **Inputs & AI role:** AI can draft verb alternatives; humans verify that tasks require authentic reasoning rather than superficial difficulty.
+- **Verification & progression:** Align every outcome with an assessment trace.
+
+### Stage 6. Content Analysis and Instructional Sequencing
+- **Purpose:** Classify and order disciplinary content (facts, concepts, principles, procedures, and local cases).
+- **Inputs & AI role:** AI can propose candidate sequences; humans audit accuracy, balance, and copyright.
+- **Verification & progression:** Ensure prerequisites are explicit before activity drafting.
+
+### Stage 7. Learning Activity and Lesson Design
+- **Purpose:** Build active, inquiry-driven sequences with clear teacher and learner roles.
+- **Inputs & AI role:** AI can generate activity variants; humans protect student agency and classroom pacing.
+- **Verification & progression:** Confirm time allocation and participation equity.
+
+### Stage 8. Differentiation and Contextual Adaptation
+- **Purpose:** Provide alternative routes for access, language, and resource constraints.
+- **Inputs & AI role:** AI can suggest accommodations; humans prevent deficit labeling and verify feasibility.
+- **Verification & progression:** Document why each adaptation was accepted or rejected.
+
+### Stage 9. Assessment Design
+- **Purpose:** Align formative and summative checks with intended reasoning and fairness limits.
+- **Inputs & AI role:** AI may draft rubric language; automated scoring must never serve as final authority.
+- **Verification & progression:** Check construct coverage and scoring transparency.
+
+### Stage 10. Peer Critique and Revision
+- **Purpose:** Subject artifacts to structured review and transparent adjudication.
+- **Inputs & AI role:** AI is not a substitute for peer/instructor adjudication; record disagreements without blind score averaging.
+- **Verification & progression:** Log every substantive revision and any unresolved dispute.
+
+### Stage 11. Final Portfolio and Dissemination
+- **Purpose:** Package durable artifacts while protecting privacy, consent, and unpublished research boundaries.
+- **Inputs & AI role:** AI may assist with formatting/indexing; humans enforce anonymization, licensing, and Q1-data exclusions.
+- **Verification & progression:** Complete final release sign-off prior to publication.
