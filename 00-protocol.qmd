@@ -1,0 +1,40 @@
+# Execution Protocol & Role-Rotation Manual {#sec-protocol}
+
+This instructional design course operates as a **flipped, role-rotating seminar** designed to integrate open-access scholarly readings, structured AI-scaffolding prompts, live peer adjudication, and post-session documentation.
+
+## Three-Stage Weekly Cycle
+1. **Pre-Class Preparation:** Teams read the assigned open-access source excerpt, execute the session's operational prompts, and prepare concise analytical outputs.
+2. **In-Class Seminar:** Rotating team presentations, theory-grounded peer critiques, Jury questioning, and instructor synthesis.
+3. **Post-Class Documentation:** One designated documentation lead per team completes the session Google Form and publishes a weekly LinkedIn reflection by the end of the week.
+
+## Cohort Structure & Rotational Roles
+The course comprises **28 collaborative teams** organized across three sections:
+- Section 1: Teams **101–109** (9 teams)
+- Section 2: Teams **201–210** (10 teams)
+- Section 3: Teams **301–309** (9 teams)
+
+Each session assigns teams to three rotational roles based on the number of operational prompts (typically 3 or 4):
+
+| Role | Allocation Rule | Core Responsibility | Time Slot |
+| :--- | :--- | :--- | :--- |
+| **Presenters** | 1 team per operational prompt (3–4 teams) | Present the output of a single assigned prompt. | **5 minutes** per team |
+| **Challengers** | Equal to Presenters (3–4 teams) | Deliver a theory-grounded critique referencing session readings (not personal opinion). | **2 minutes** per team |
+| **The Jury** | All remaining teams | Listen actively and surface the sharpest question or weakest analytical link. | Open Q&A / floor |
+
+> **Rotation Guarantee:** Roles rotate sequentially each week so that every team experiences Presenting, Challenging, and Jury duties across the semester.
+
+## Teaching Assistant (UTA) Checklist
+- **Pre-Class:** Assign rotational roles and post the schedule to the unified Telegram channel one day prior to class.
+- **In-Class:** Enforce strict timekeeping (**5 min** Presenter / **2 min** Challenger).
+- **Post-Class:** Log recurring operational issues and brief the instructor.
+
+## Growth-Oriented Feedback Schema
+Following each session, teams receive non-graded, formative feedback focused strictly on deepening inquiry and design agency:
+- **Strengths:** Specific local, contextual, or authentic human elements achieved.
+- **Guiding Question:** One targeted challenge designed to push the team past linear or generic AI clichés.
+
+## Weekly Bilingual Dissemination & Asset Protocol (Sessions 1–11)
+Each session produces two posters (**FA** and **EN**) uploaded to the team's shared Google Drive folder (`Edu_TeamXXX`):
+- **Dimensions:** 2480 × 3508 px preferred (minimum 1754 px width, portrait).
+- **Format & Size:** PNG (best for small text/tables) or high-quality JPG (≥ 85%), 1–10 MB, **no ZIP**.
+- **Naming Pattern:** `S01_Team201_EN.png` / `S01_Team201_FA.png` (Latin letters and digits only, no spaces or Persian characters).

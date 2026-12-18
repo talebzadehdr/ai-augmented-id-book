@@ -1,0 +1,37 @@
+# Problem Framing & Contextual Needs Analysis {#sec-problem-and-needs}
+
+This chapter synthesizes **Lessons 3 and 4** of *AI-Augmented Instructional Design* (*طراحی آموزشی با رویکرد هم‌افزایی هوش مصنوعی*). It moves pre-service social studies teachers from selecting a lesson to diagnosing why learner passivity persists and analyzing the socio-cultural constraints that generic AI models routinely miss.
+
+## Core Premise & Continuity
+- **Lesson 3 (Problem Definition & Source Tracing):** Treats a low passivity index from the prior term's open-science baseline as a *symptom*, not the problem itself, guiding teams to trace root causes before inventing solutions.
+- **Lesson 4 (Needs Assessment & Learner/Context Analysis):** Reframes needs assessment from a one-off survey into an ongoing, dialogic inquiry that accounts for psychological strain, infrastructure disruptions, and local norms.
+- **Capstone Alignment:** Feeds directly into **Portfolio Chapter 2** (6-part Problem Profile, cognitive/affective/contextual needs report, prioritized solution matrix, and reflection box).
+
+## Source Reading Brief (Open-Access References)
+- **Session 3:** Needs assessment & problem framing (e.g., Sanders, Hutton, Hannas) — symptom-to-root diagnosis logic.
+- **Session 4:** Learner & contextual needs models (e.g., Hutton, Hannas, Altschuld) — multi-layered learner & setting constraints.
+
+## AI Scaffolding Prompts (Copyable)
+
+### Prompt 0 — Role Calibration
+> Act as a diagnostic needs-assessment specialist in social studies education. Distinguish surface symptoms from root causes, surface blind spots in AI-generated summaries, and require empirical or contextual evidence before accepting any claim.
+
+### Prompt 1 — Symptom-to-Root Diagnosis (Session 3)
+> Using the prior-term passivity baseline for our target lesson, separate indicators from root causes, list rival explanations, and draft a six-part Problem Profile (title, symptoms, root tracing, consequences, success criteria, constraints).
+
+### Prompt 2 — Comparative Needs Models (Session 4)
+> Compare classical needs-assessment frameworks (Hutton, Hannas, Altschuld) in a concise table focusing on learner agency, data timing, and sensitivity to local crises.
+
+### Prompt 3 — AI Blind-Spot Audit (Session 4)
+> Suppose a teacher asks an LLM to draft an online needs-assessment survey for a crisis-affected or resource-constrained class. Identify the top blind spots (emotional state, infrastructure limits, tacit norms) and explain what human verification is mandatory.
+
+### Prompt 4 — Needs Report & Solution Matrix
+> Synthesize our diagnostic findings into a Needs Assessment Report covering cognitive, affective, and contextual needs, paired with a Solution Matrix prioritized by urgency and impact.
+
+## Seminar & Critique Card
+- **Roles (28 teams):** Presenters (**5 min**), Challengers (**2 min** theory-grounded critique), Jury (flag missing contextual constraints).
+
+## Post-Session Google Form Blueprint & Feedback Rubric
+- **Session 3–4 Fields:** Problem Profile, Sanders vs. Ifenthaler poster, paradigm analysis, AI blind-spot critique, Needs Report & Solution Matrix, AI model logs (text/image), and reflections.
+- **Bilingual LinkedIn Asset:** Upload `S03_TeamXXX_EN`/`FA` and `S04_TeamXXX_EN`/`FA` to `Edu_TeamXXX`.
+- **Feedback Schema (Non-Graded):** **Strengths** + **Guiding Question**.

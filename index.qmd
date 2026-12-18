@@ -1,0 +1,13 @@
+# Welcome {.unnumbered}
+
+**AI-Augmented Instructional Design** (*طراحی آموزشی با رویکرد هم‌افزایی هوش مصنوعی*) presents a reproducible seminar protocol for pre-service social studies teachers. Rather than treating generative AI as a shortcut or publishing raw student datasets ahead of peer-reviewed journal work, this web book documents the **open-source instructional architecture**:
+
+1. **Open-Access Reading Briefs:** Scholarly anchors discovered via Google and Google Scholar (linked, not republished in full).
+2. **AI Scaffolding Prompts:** Stage-gated prompts that preserve human pedagogical judgment.
+3. **Role-Rotating Seminars:** 28 teams across Sections **101–109**, **201–210**, and **301–309**, with **5-minute** presentations, **2-minute** theory-grounded critiques, and active Jury questioning.
+4. **Telemetry Schemas & Growth Feedback:** Standardized Google Form blueprints (Sessions 1–11) and non-graded growth-oriented feedback (**Strengths** + **Guiding Question**).
+5. **Bilingual Dissemination & Capstone Portfolio:** Weekly `FA`/`EN` LinkedIn posters (`Edu_TeamXXX`) culminating in an **8-chapter** product-centered portfolio (`TeamXXX_Final_Portfolio.docx` and `.pdf`).
+
+## Publication & Privacy Boundaries
+- **Discoverability Hub:** Hosted as a Quarto web book on GitHub Pages for search-engine indexing, paired with a methodological note on SSRN/OSF and archival DOIs on Zenodo.
+- **Q1 Manuscript Protection:** Raw Google Form responses, uploaded student artifacts, and quantitative/qualitative findings remain private for Q1 journal submission; only blank instrument schemas appear in the appendices.

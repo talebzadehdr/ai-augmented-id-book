@@ -1,0 +1,13 @@
+# Teacher Identity, Portfolios & Open Dissemination {#sec-identity-dissemination}
+
+This closing chapter translates **Lesson 12** into professional agency and reproducible open-science archiving.
+
+## Core Premise & Continuity
+- Reframes the pre-service teacher from passive analyzer to learning-environment architect.
+- Connects the **8-chapter** capstone portfolio (`TeamXXX_Final_Portfolio.docx` and `.pdf`) to the closing rite-of-passage narrative (~500-word identity arc, ~100-word message to future teachers, Zenodo metadata checklist, and timeline).
+
+## Source Reading Brief & Prompts
+- Anchor open-access references on teacher agency and open educational resources; use Prompts 0–3 to audit coherence without rewriting raw evidence.
+
+## Seminar & Critique Card & Feedback Schema
+- **Roles:** Presenters (**5 min**), Challengers (**2 min**), Jury; **Feedback Schema (Non-Graded):** **Strengths** + **Guiding Question**.

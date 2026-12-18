@@ -1,0 +1,23 @@
+# Evaluation, Blind Peer Adjudication & Interactive Media {#sec-evaluation-media}
+
+This chapter synthesizes **Lessons 10 and 11**, pairing 4×4 instructional-plan rubrics and Comparative Adjudication Protocol (CAP) peer reviews with deep-interaction media design.
+
+## Core Premise & Continuity
+- **Lesson 10 (Evaluation & CAP):** Audits algorithmic scoring against human peer judgment and local constraints.
+- **Lesson 11 (Interactive Message Design):** Upgrades passive media into deep interaction using the feedback triad (positive feedback, guiding question, closing encouragement).
+- **Capstone Alignment:** Feeds **Portfolio Chapters 7 and 8** (4×4 rubric + CAP report; interactive media package + 200-word build/test report).
+
+## Source Reading Brief (Open-Access References)
+Link open-access Google/Scholar sources on rubric validation, peer adjudication, and interactive instructional media.
+
+## AI Scaffolding Prompts (Copyable)
+- **Prompt 0–3:** Evaluator/interaction roles, classical vs. modern contrasts, and scenario stress-tests.
+- **Prompt 4:** Draft the 4×4 rubric, CAP audit table, and interactive media prototype brief.
+
+## Seminar & Critique Card
+- **Roles:** Presenters (**5 min**), Challengers (**2 min** theory-grounded critique), Jury (surface score-inflation bias).
+
+## Post-Session Google Form Blueprint & Feedback Rubric
+- **Session 10–11 Fields:** Including **Session 11** (four team roles, Session 10 guiding question, upgrading AI media from clicking to deep interaction via the feedback triad, media design doc, interactive prototype, 200-word build/test report, paradigmatic poster, and AI model logs).
+- **LinkedIn Assets:** `S10` and `S11` (`EN` and `FA`) in `Edu_TeamXXX`.
+- **Feedback Schema (Non-Graded):** **Strengths** + **Guiding Question**.

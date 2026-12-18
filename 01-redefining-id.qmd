@@ -1,0 +1,45 @@
+# Redefining Instructional Design: From Linear Models to AI-Augmented Co-Design {#sec-redefining-id}
+
+This chapter synthesizes **Lessons 1 and 2** of *AI-Augmented Instructional Design* (*طراحی آموزشی با رویکرد هم‌افزایی هوش مصنوعی*). Rather than treating instructional design as a linear pipeline (analysis → design → development → implementation → evaluation) or treating generative AI as a neutral vending machine, pre-service social studies teachers reframe the teacher as an **architect of learning environments** who consciously coordinates human judgment, open scholarship, and Large Language Models (LLMs).
+
+## Core Premise & Continuity
+- **Lesson 1 (Redefining ID):** Shifts design logic from static ADDIE-style linearity to an iterative human–AI cycle anchored in the prior term's open-science content-analysis baseline (11 textbooks, 160 lessons, and passive-text indicators).
+- **Lesson 2 (Learning Theories & AI):** Demonstrates that AI is not epistemologically neutral; selecting a learning theory (**behaviorism**, **cognitivism/Gagné**, or **constructivism**) governs how AI is scaffolded and constrained.
+- **Capstone Alignment:** Feeds directly into **Portfolio Chapter 1** (Project Charter, target textbook/lesson selection, four-role team matrix, and initial reflection box).
+
+## Source Reading Brief (Open-Access References)
+Cite and link open-access versions retrieved via Google or Google Scholar rather than republishing full-text copyrighted articles:
+
+| Session | Core Reference Focus | Required Reading Scope | Primary Design Question |
+| :--- | :--- | :--- | :--- |
+| **Session 1** | Reigeluth (1983) — Traditional ID foundations; Dogan (2025) — Human–AI co-design | Core assumptions table and co-design steps | Where do linear assumptions break down once AI enters the classroom? |
+| **Session 2** | Gagné's events of instruction & Molenaar (hybrid human–AI framing) | Nine instructional events & epistemological assumptions | Which theory prevents superficial AI automation for the target lesson? |
+
+## AI Scaffolding Prompts (Copyable)
+
+### Prompt 0 — Role Calibration
+> Act as an instructional architect specializing in AI-augmented social studies education. Help me move from passive content consumption to co-design. Ground every response in instructional design theory, highlight boundaries of human pedagogical judgment, and flag every point where a teacher—not the model—must decide.
+
+### Prompt 1 — Deconstructing Linear ID (Session 1)
+> Using Reigeluth (1983), extract three foundational assumptions of traditional instructional design. Build a table showing where each assumption holds and where it fails under AI use, then write one paragraph explaining why ADDIE alone is insufficient.
+
+### Prompt 2 — Human–AI Co-Design Logic (Session 1)
+> Using Dogan (2025), summarize the human–AI co-design cycle in five steps, contrast it with ADDIE in a two-column table, and identify one social studies risk requiring human veto power.
+
+### Prompt 3 — Theory-to-AI Alignment Matrix (Session 2)
+> Map Gagné's nine instructional events to their hidden learner assumptions, then draft three ~100-word micro-scenarios for the same target social studies lesson: (a) AI supporting behaviorism, (b) AI supporting cognitivism, and (c) AI supporting constructivism.
+
+### Prompt 4 — Project Charter & Theory Selection
+> Synthesize our selected textbook and lesson into a concise Project Charter (problem, goal, deliverable, success criteria, four-role team assignments: Prompt Engineer, Documentation Manager, Quality Evaluator, Team Secretary) and justify our primary learning-theory stance.
+
+## Seminar & Critique Card
+- **Cohort Scope:** 28 teams across Sections **101–109**, **201–210**, and **301–309**, rotated by the UTA via Telegram one day before class.
+- **Presenters (5 min per team):** Present one operational prompt output (e.g., comparison matrix or charter).
+- **Challengers (2 min per team):** Deliver a theory-grounded critique referencing session readings—not personal preference.
+- **The Jury:** Remaining teams ask the sharpest methodological question or expose the weakest theory-to-AI link.
+
+## Post-Session Google Form Blueprint & Feedback Rubric
+- **Session 1 Form Fields:** Class/team ID, textbook and lesson number, project problem/goal/deliverable/success criteria, comparison poster, main challenge, and key takeaway.
+- **Session 2 Form Fields:** Selected theory, three ~100-word theory-aligned AI micro-scenarios, Gagné vs. Molenaar comparison poster, main challenge, and key takeaway.
+- **Bilingual LinkedIn Asset:** Upload `S01_TeamXXX_EN`/`FA` and `S02_TeamXXX_EN`/`FA` to `Edu_TeamXXX`.
+- **Feedback Schema (Non-Graded):** **Strengths** + **Guiding Question**.

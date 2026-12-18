@@ -1,0 +1,32 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "AI-Augmented Instructional Design in Social Studies"
+  subtitle: "A Reproducible Protocol of Open Readings, Scaffolding Prompts, and Peer Critique"
+  author: "Hossein Talebzadeh"
+  language: en
+  chapters:
+    - index.qmd
+    - 00-protocol.qmd
+    - 01-redefining-id.qmd
+    - 02-problem-and-needs.qmd
+    - 03-objectives-and-content.qmd
+    - 04-concepts-and-causality.qmd
+    - 05-evaluation-and-critique.qmd
+    - 06-identity-and-dissemination.qmd
+  appendices:
+    - appendices/google-form-schema.qmd
+    - appendices/prompt-bank.qmd
+    - appendices/capstone-portfolio-guide.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-copy: true
+  pdf:
+    documentclass: krantz

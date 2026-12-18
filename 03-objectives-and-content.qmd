@@ -1,0 +1,25 @@
+# AI-Resilient Objectives & Content Engineering {#sec-objectives-content}
+
+This chapter synthesizes **Lessons 5 and 6** (*AI-Augmented Instructional Design* / طراحی آموزشی با رویکرد هم‌افزایی هوش مصنوعی), shifting teams from generic textbook goals to AI-resistant learning outcomes and multimodal task engineering.
+
+## Core Premise & Continuity
+- **Lesson 5 (Terminal Goals & Outcomes):** Reframes goals into measurable outcomes strengthened against shallow LLM shortcuts using the three-step hardening pattern (level selection, context grounding, and process verification).
+- **Lesson 6 (Content & Task Redesign):** Maps five content types against visual, auditory, and kinesthetic modalities, auditing AI proposals against TVDT failure modes.
+- **Capstone Alignment:** Feeds **Portfolio Chapter 3** (5-column outcomes table, 3×5 content–modality matrix, TVDT resilience note, and reflection box).
+
+## Source Reading Brief (Open-Access References)
+- **Session 5:** Bloom-level operationalization and AI-resilient outcome framing.
+- **Session 6:** Content classification, Merrill/Reigeluth sequencing logic, and TVDT failure-mode audits.
+
+## AI Scaffolding Prompts (Copyable)
+- **Prompt 0 (Role Calibration):** Act as an objectives and content architect who flags brittle, easily automated learning outcomes.
+- **Prompt 1–2 (Paradigm Contrast):** Contrast traditional syllabus objectives with AI-resilient outcomes and debate tables.
+- **Prompt 4 (Deliverable Synthesis):** Draft the 5-column outcomes table and 3×5 modality matrix grounded in the team's target social studies lesson.
+
+## Seminar & Critique Card
+- **Roles (28 teams; Sections 101–109, 201–210, 301–309):** Presenters (**5 min**), Challengers (**2 min** theory-grounded critique), Jury (targeted counter-examples).
+
+## Post-Session Google Form Blueprint & Feedback Rubric
+- **Session 5–6 Fields:** Debate/3×5 matrices, TVDT vulnerability rationale, modality redesigns (visual/auditory/kinesthetic), AI model logs (text/image/free/paid), and reflections.
+- **LinkedIn Assets:** Upload `S05_TeamXXX_EN`/`FA` and `S06_TeamXXX_EN`/`FA` to `Edu_TeamXXX`.
+- **Feedback Schema (Non-Graded):** **Strengths** + **Guiding Question**.

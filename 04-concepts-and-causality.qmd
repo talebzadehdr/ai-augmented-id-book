@@ -1,0 +1,24 @@
+# Designing for Concepts, Causality & Special Contexts {#sec-concepts-causality}
+
+This chapter integrates **Lessons 7, 8, and 9**, moving pre-service teachers from concept/procedure lessons to multi-layered causal inquiry and differentiated higher-order thinking (HOTS).
+
+## Core Premise & Continuity
+- **Lesson 7 (Concepts & Procedures — Lesson Plan 1):** Guards against cognitive offloading and false negative/positive AI examples during guided practice.
+- **Lesson 8 (Principles & Causal Chains — Lesson Plan 2):** Counters single-cause linear reasoning by requiring economic, cultural, and political causal layers.
+- **Lesson 9 (HOTS & Special Contexts — Lesson Plan 3):** Applies differentiation (e.g., Tomlinson process/product adjustments) and teacher agency (e.g., Kokorova framing) across multi-grade, gifted, inclusive, and local-crisis settings.
+- **Capstone Alignment:** Feeds **Portfolio Chapters 4, 5, and 6** (Lesson Plans 1–3 plus the 3×5 adaptation addendum).
+
+## Source Reading Brief (Open-Access References)
+Link open-access Google/Scholar sources covering concept/procedure instruction, causal modeling, and differentiated HOTS.
+
+## AI Scaffolding Prompts (Copyable)
+- **Prompt 0–3:** Role calibration, classical vs. contemporary framing, and debate/scenario stress-testing.
+- **Prompt 4:** Generate Lesson Plans 1–3 and the 3×5 adaptation addendum with explicit anti-shortcut checkpoints.
+
+## Seminar & Critique Card
+- **Roles:** Presenters (**5 min**), Challengers (**2 min** theory-grounded critique), Jury (audit for hidden single-cause assumptions).
+
+## Post-Session Google Form Blueprint & Feedback Rubric
+- **Sessions 7–9 Fields:** Prior guiding-question response, Lesson Plans 1–3, anti-cheating mechanisms, 5-minute podcast/causal poster (Session 8), LinkedIn poster & 3×5 addendum (Session 9), and AI model logs.
+- **LinkedIn Assets:** `S07`–`S09` (`EN` and `FA`) in `Edu_TeamXXX`.
+- **Feedback Schema (Non-Graded):** **Strengths** + **Guiding Question**.
