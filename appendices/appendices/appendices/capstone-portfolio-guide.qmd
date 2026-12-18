@@ -1,0 +1,20 @@
+# Capstone Portfolio Specification (8 Product Chapters) {#sec-capstone}
+
+At the end of the term, each team submits **two identical files**:
+- `TeamXXX_Final_Portfolio.docx` (editable)
+- `TeamXXX_Final_Portfolio.pdf` (exported directly from the final Word file for matching page numbers)
+
+## Document Architecture
+- **Cover Page & Table of Contents** (no student ID numbers; running header: *طراحی آموزشی با رویکرد هم‌افزایی هوش مصنوعی*)
+- **Opening Section (max 1 page):** Team roadmap & lesson overview
+- **Chapters 1–8 (Product-Centered):**
+  1. Project Charter & Target Lesson
+  2. Diagnosis & Needs Assessment Package
+  3. Objectives & Content Engineering (5-column table + 3×5 matrix)
+  4. Lesson Plan 1 (Concepts & Procedures)
+  5. Lesson Plan 2 (Principles & Causal Chains)
+  6. Lesson Plan 3 (HOTS & 3×5 Adaptation Addendum)
+  7. Evaluation Package (4×4 Rubric & Blind Peer Review / CAP)
+  8. Interactive Media Package & 200-Word Build/Test Report
+- **Closing Section — Rite of Passage (max 2 pages):** ~500-word identity arc, ~100-word message to future teachers, Zenodo metadata checklist, and timeline
+- **Process Evidence Appendix (max 2 pages):** Artifact index, short Google Form reference table, and self-audit checklist
