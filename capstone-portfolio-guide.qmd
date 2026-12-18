@@ -1,0 +1,7 @@
+# Capstone Portfolio Specification (8 Product Chapters) {#sec-capstone}
+
+Submit two matching files: `TeamXXX_Final_Portfolio.docx` and `TeamXXX_Final_Portfolio.pdf`.
+
+- **Chapters 1–8:** Charter & target lesson; Needs & diagnosis; Objectives & 3×5 content matrix; Lesson Plans 1–3 (with 3×5 addendum); Evaluation & CAP; Interactive media & 200-word build/test report.
+- **Closing & Evidence:** Rite-of-passage reflection, Zenodo metadata checklist, and process evidence index.
+- **Formative Feedback:** Strengths and Guiding Question only (no numerical score column).
