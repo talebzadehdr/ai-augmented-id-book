@@ -1,0 +1,9 @@
+# Consolidated Prompt Bank & Model Logging Guide {#sec-prompt-bank}
+
+- **Prompt 0:** Role calibration and human-veto boundaries.
+- **Prompt 1:** Classical instructional design framing.
+- **Prompt 2:** Contemporary human–AI co-design affordances and risks.
+- **Prompt 3:** Paradigmatic comparison or stress-test scenarios.
+- **Prompt 4:** Session deliverable grounded in the target social studies lesson.
+
+Logged models per session: Text Generation, Image Generation, Paid Tier, Free Tier.
