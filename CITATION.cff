@@ -1,12 +1,18 @@
 cff-version: 1.2.0
-message: "If you use this methodological framework or its blank schemas, please cite it as below."
-title: "AI-Augmented Instructional Design in Social Studies"
-type: software
+message: "If you use this methodological framework, operational protocol, or blank toolkit schemas, please cite it as below."
+title: "AI-Augmented Instructional Design in Social Studies: A Reproducible Methodological Framework and Operational Protocol"
 authors:
   - family-names: "Talebzadeh"
     given-names: "Hossein"
-repository-code: "https://github.com/talebzadehdr/ai-augmented-id-book"
+    affiliation: "Farhangian University"
 url: "https://talebzadehdr.github.io/ai-augmented-id-book/"
-abstract: "A Quarto-based methodological resource and blank instrument toolkit for AI-augmented instructional design in social studies teacher education."
-version: "0.2.0-draft"
-date-released: "2026-12-18"
+repository-code: "https://github.com/talebzadehdr/ai-augmented-id-book"
+date-released: "2026-12-19"
+version: "2.0.0"
+keywords:
+  - "instructional design"
+  - "human-AI co-thinking"
+  - "social studies education"
+  - "assessment validity"
+  - "design-based research"
+  - "operational protocol"
