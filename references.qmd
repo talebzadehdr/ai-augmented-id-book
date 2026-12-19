@@ -1,42 +1,47 @@
-# Reference Corpus and Scholarly Mapping
+# References and Verified Corpus
 
-> **Editorial Verification Note:** This bibliography is compiled from the author's verified course handouts and preprints. Duplicate entries appearing across course modules have been consolidated into a clean 24-item corpus.
+> **Epistemic Status Note:** This bibliography consolidates the verified foundational corpus supporting the framework (*Implemented* / *Adapted* in course reasoning) alongside methodological sources for ongoing *retrospectively articulated* and *proposed for future testing* components. Entries are synchronized with `references.bib`.
 
-## Scholarly Mapping Table
+## Core Instructional Design & Systems Foundations
 
-| Framework Concept / Area | Relevant Scholarly Tradition | Key Sources in Corpus | Contribution to This Book |
-| :--- | :--- | :--- | :--- |
-| Instructional design & sequencing | Classical & systems ID | Merrill (2002); Reigeluth (1999); Loua (2023); Ebrahimi et al. (2025) | Anchors design logic and avoids caricaturing prior models |
-| Human–AI co-design & agency | AI in education & teacher agency | Dogan (2025); Molenaar (2022); Cukurova (2025); Jiang et al. (2025) | Grounds human-in-the-loop authority and audit gates |
-| Learning analytics & study success | Systematic reviews | Ifenthaler & Yau (2020) | Supports evidence-informed instructional monitoring |
-| Objectives, cognition & differentiation | Taxonomies & inclusive teaching | Anderson & Krathwohl (2001); Ennis (1989); Tomlinson (2014); Chan & Wong (2025) | Frames AI-resilient outcomes and equity adaptations |
-| Evaluation, peer review & rubrics | Formative assessment & measurement | Tessmer (1993); Topping (1998); سیف (۱۳۸۵); Fernández-Sánchez et al. (2025) | Supports structured critique and non-automated judgment |
-| Design science & reflective practice | Iterative inquiry & interaction | Laurillard (2012); Moore (1989); Anderson (2003); Schön (1983); Mezirow (1991); Kolb (1984) | Informs recursive redesign and portfolio documentation |
-| Author's preprints & working papers | SSRN methodological outputs | Talebzadeh (2026, TVDT); Talebzadeh (2026, SSRN 7322500) | Links open protocols to broader scholarship without exposing Q1 data |
+- Dick, W., Carey, L., & Carey, J. O. (2015). *The Systematic Design of Instruction* (8th ed.). Pearson.
+- Gagné, R. M., Wager, W. W., Golas, K. C., & Keller, J. M. (2005). *Principles of Instructional Design* (5th ed.). Wadsworth.
+- Merrill, M. D. (2002). First principles of instruction. *Educational Technology Research and Development*, 50(3), 43–59.
+- Morrison, G. R., Ross, S. M., Morrison, J. R., & Kalman, H. K. (2019). *Designing Effective Instruction* (8th ed.). Wiley.
+- Reiser, R. A., & Dempsey, J. V. (Eds.). (2018). *Trends and Issues in Instructional Design and Technology* (4th ed.). Pearson.
+- Smith, P. L., & Ragan, T. J. (2005). *Instructional Design* (3rd ed.). Wiley.
 
-## Consolidated Reference List
+## Learning Theories, Cognition & Context
 
-1. Anderson, L. W., & Krathwohl, D. R. (Eds.). (2001). *A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives*. Longman.
-2. Anderson, T. (2003). Getting the mix right again: An updated and theoretical rationale for interaction. *International Review of Research in Open and Distance Learning*, 4(2), 1–14.
-3. Chan, C. K. Y., & Wong, H. Y. (2025). Assessing the ability of generative AI in English literary analysis through Bloom's Taxonomy. *Discover Computing*, 28(1), 127.
-4. Cukurova, M. (2025). *Promoting and Protecting Teacher Agency in the Age of Artificial Intelligence*. UNESCO Publishing.
-5. Dogan, S. (2025). A human-AI hybrid co-design model: Planning effective instruction with ChatGPT. *Asian Journal of Distance Education*, 20(1).
-6. Ebrahimi, F., Masoudian, T., & Khiabani, M. M. (2025). Integrating ADDIE needs assessment with Kirkpatrick evaluation: a systematic review. *Asian Journal of Education and Social Studies*, 51(3), 350–376.
-7. Ennis, R. H. (1989). Critical thinking and subject specificity: Clarification and needed research. *Educational Researcher*, 18(3), 4–10.
-8. Fernández-Sánchez, A., Lorenzo-Castiñeiras, J. J., & Sánchez-Bello, A. (2025). Navigating the future of pedagogy: The integration of AI tools in developing educational assessment rubrics. *European Journal of Education*, 60(1), e12826.
-9. Ifenthaler, D., & Yau, J. Y. K. (2020). Utilising learning analytics to support study success in higher education: A systematic review. *Educational Technology Research and Development*, 68(4), 1961–1990.
-10. Jiang, Y.-H., et al. (2025). Agentic workflow for education: Concepts and applications. *arXiv preprint arXiv:2509.01517*.
-11. Kolb, D. A. (1984). *Experiential Learning: Experience as the Source of Learning and Development*. Prentice-Hall.
-12. Laurillard, D. (2012). *Teaching as a Design Science: Building Pedagogical Patterns for Learning and Technology*. Routledge.
-13. Loua, Y. O. P. (2023). *The impact of using Gagne's nine events of instruction on student's academic achievement and satisfaction in an online English course for French speakers* (Doctoral dissertation, University of South Alabama).
-14. Merrill, M. D. (2002). First Principles of Instruction. *Educational Technology Research and Development*, 50(3), 43–59.
-15. Mezirow, J. (1991). *Transformative Dimensions of Adult Learning*. Jossey-Bass.
-16. Moore, M. G. (1989). Three types of interaction. *The American Journal of Distance Education*, 3(2), 1–6.
-17. Reigeluth, C. M. (1999). *Instructional-Design Theories and Models: A New Paradigm of Instructional Theory* (Vol. II). Lawrence Erlbaum.
-18. Schön, D. A. (1983). *The Reflective Practitioner: How Professionals Think in Action*. Basic Books.
-19. Tessmer, M. (1993). *Planning and Conducting Formative Evaluations*. Kogan Page.
-20. Tomlinson, C. A. (2014). *The Differentiated Classroom: Responding to the Needs of All Learners* (2nd ed.). ASCD.
-21. Topping, K. J. (1998). Peer assessment between students in colleges and universities. *Review of Educational Research*, 68(3), 249–276.
-22. Talebzadeh, H. (2026). *When Design Fails: A Diagnostic Analysis of Vulnerable AI-Mediated Teacher-Designed Tasks Using the Task Vulnerability Diagnostic Triad (TVDT)*. SSRN.
-23. Talebzadeh, H. (2026). *The Assessment Cycle: From Question Design to Feedback Generation in AI-enhanced Teaching*. Available at SSRN 7322500.
-24. سیف، ع. ا. (۱۳۸۵). *اندازه‌گیری، سنجش و ارزشیابی آموزشی*. نشر دوران.
+- Jonassen, D. H. (1999). Designing constructivist learning environments. In C. M. Reigeluth (Ed.), *Instructional-Design Theories and Models* (Vol. 2, pp. 215–239). Lawrence Erlbaum.
+- Kirschner, P. A., Sweller, J., & Clark, R. E. (2006). Why minimal guidance during instruction does not work. *Educational Psychologist*, 41(2), 75–86.
+- Mayer, R. E. (2021). *Multimedia Learning* (3rd ed.). Cambridge University Press.
+- Meyer, A., Rose, D. H., & Gordon, D. (2014). *Universal Design for Learning: Theory and Practice*. CAST Professional Publishing.
+- Skinner, B. F. (1954). The science of learning and the art of teaching. *Harvard Educational Review*, 24(2), 86–97.
+- Sweller, J., Ayres, P., & Kalyuga, S. (2011). *Cognitive Load Theory*. Springer.
+- Vygotsky, L. S. (1978). *Mind in Society: The Development of Higher Psychological Processes*. Harvard University Press.
+
+## Problem Framing, Needs Assessment & Inquiry
+
+- Jonassen, D. H. (2000). Toward a design theory of problem solving. *Educational Technology Research and Development*, 48(4), 63–85.
+- Rossett, A. (2009). *First Things Fast: A Handbook for Performance Analysis* (2nd ed.). Pfeiffer.
+- Schön, D. A. (1983). *The Reflective Practitioner: How Professionals Think in Action*. Basic Books.
+- Witkin, B. R., & Altschuld, J. W. (1995). *Planning and Conducting Needs Assessments: A Practical Guide*. Sage.
+
+## Assessment Validity, Psychometrics & Feedback
+
+- Black, P., & Wiliam, D. (1998). Assessment and classroom learning. *Assessment in Education: Principles, Policy & Practice*, 5(1), 7–74.
+- Crocker, L., & Algina, J. (2008). *Introduction to Classical and Modern Test Theory*. Information Age Publishing.
+- Kane, M. T. (2013). Validating the interpretations and uses of test scores. *Journal of Educational Measurement*, 50(1), 1–73.
+- Lawshe, C. H. (1975). A quantitative approach to content validity. *Personnel Psychology*, 28(4), 563–575.
+- Shute, V. J. (2008). Focus on formative feedback. *Review of Educational Research*, 78(1), 153–189.
+
+## Design-Based Research (DBR) & Human–AI Co-Thinking
+
+- Anderson, T., & Shattuck, J. (2012). Design-based research: A decade of progress in educational research. *Educational Researcher*, 41(1), 16–25.
+- Design-Based Research Collective. (2003). Design-based research: An emerging paradigm for educational inquiry. *Educational Researcher*, 32(1), 5–8.
+- Molenaar, I. (2022). Towards hybrid human-AI regulation in learning analytics. *Computers and Education: Artificial Intelligence*, 3, 100070.
+- Shneiderman, B. (2022). *Human-Centered AI*. Oxford University Press.
+
+::: {#refs}
+:::
