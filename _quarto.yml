@@ -1,6 +1,6 @@
 project:
   type: book
-  output-dir: _site
+  output-dir: docs
 
 book:
   title: "AI-Augmented Instructional Design in Social Studies"
