@@ -1,93 +1,135 @@
 # Operational Protocol: From Instructional Problem to Evaluated Learning Design
 
-> **Epistemic Status Note:** This protocol provides a structured operational template (*retrospectively articulated* and *proposed for future testing* where expanded beyond the baseline course records). Local adaptation is mandatory, and empirical claims require independent evaluation.
+> **Epistemic Status Note:** This chapter is *retrospectively articulated* from the course design records and *proposed for future testing* where expanded into full 12-component stage specifications. It is designed to answer *how* another instructor can execute the workflow without duplicating classroom narrative chapters or exposing unpublished Q1 student data.
 
-## Twelve-Part Stage Template
+## End-to-End Output Chain (Stages 1–4)
 
-Every stage in this protocol is designed to be documented consistently using twelve elements:
+1. **Stage 1 — Instructional Project Charter:** What scope, curriculum unit, constraints, and team roles define the project?
+2. **Stage 2 — Six-Part Instructional Problem Profile:** What underlying problem—distinct from surface symptoms—is being addressed, and what competing hypotheses exist?
+3. **Stage 3 — Contextual Needs Assessment Report:** Under which verified conditions, uncertainties, and barriers does the problem sit?
+4. **Stage 4 — Learning Theory Selection and Alignment Report:** Which learning theory (or justified synthesis) governs task design and AI boundaries in subsequent stages?
+
+## Standard 12-Component Stage Template
+
+Every stage in this protocol uses the same twelve elements:
 
 1. Purpose
-2. Theoretical foundation
-3. Required inputs
-4. Human activities
-5. AI-supported activities
-6. Recommended prompts (reference IDs)
-7. Expected outputs
-8. Quality criteria
-9. Potential errors
-10. Human verification requirements
-11. Documentation requirements
-12. Conditions for revision or progression
+2. Theoretical Foundation
+3. Required Inputs
+4. Human Activities
+5. AI-Supported Activities
+6. Recommended Prompts
+7. Expected Outputs
+8. Quality Criteria
+9. Potential Errors
+10. Human Verification
+11. Documentation
+12. Conditions for Revision and Progression
 
-## Stage-by-Stage Operational Summary
+---
 
-| Stage | Core Focus | Primary Inputs | Key Outputs | Mandatory Human Gate |
+## Stage 1. Context and Project Selection
+
+1. **Purpose:** Establish a realistic, bounded instructional design scope aligned with official curriculum sources, available time, resources, and team capacity.
+2. **Theoretical Foundation:**
+   - *Context-bound instructional design:* Design decisions are meaningful only within their implementation setting.
+   - *Scope definition:* Boundaries must allow drafting, review, and evaluation within the course window.
+   - *Design feasibility:* Pedagogical quality depends on operational viability as well as conceptual appeal.
+3. **Required Inputs:**
+
+| Input | Description |
+| :--- | :--- |
+| Curriculum source | Official textbook, syllabus, or curriculum standard |
+| Subject and grade | Course title and grade/cohort level |
+| Target unit | Specific chapter, lesson, or topic |
+| Institutional context | School or university constraints and norms |
+| Available resources | Human, digital, and physical assets |
+| Time constraints | Actual design and delivery schedule |
+| Team composition | Members and initial role assignments |
+
+4. **Human Activities:** Select the topic and unit; define boundaries; identify official sources; record real constraints; judge feasibility.
+5. **AI-Supported Activities:** Suggest scoping options, cluster related concepts, surface prerequisite questions, and stress-test feasibility. AI must **not** fabricate official textbooks or treat unverified outputs as curriculum authority.
+6. **Recommended Prompts:**
+   > Act as an instructional design consultant. We are selecting a specific curriculum topic for an AI-augmented instructional design project. Help us: (1) define instructional scope, (2) identify official curriculum materials needed, (3) list likely contextual/institutional constraints, (4) suggest feasible boundaries, and (5) identify missing information requiring verification. Do not invent learner characteristics, curriculum requirements, or institutional conditions. Present options, not decisions.
+7. **Expected Outputs:** **Instructional Project Charter** (title, textbook/grade/lesson, initial problem/opportunity, overarching goal, target deliverable, in-scope/out-of-scope boundaries, sources, constraints, initial success criteria, team roles).
+8. **Quality Criteria:** Narrow and bounded topic; tied to official curriculum; deliverable achievable in timeframe; constraints not hidden; goal matches artifact.
+9. **Potential Errors:** Overly broad topic; tool-driven selection; assuming unavailable infrastructure; substituting unofficial summaries for standards; unfeasible capstone scope.
+10. **Human Verification:** Instructor and team approve topic selection and feasibility.
+11. **Documentation:** Archive initial Project Charter, source list, and scope revisions.
+12. **Conditions for Revision and Progression:** Advance to Stage 2 only when topic, scope, target learners, and expected product are explicit.
+
+---
+
+## Stage 2. Instructional Problem Framing
+
+1. **Purpose:** Convert an observed symptom or classroom concern into a precise, investigable, and actionable instructional problem.
+2. **Theoretical Foundation:** Symptom vs. problem distinction, problem representation, root-cause reasoning, and evidence-informed diagnosis—treating initial explanations as hypotheses rather than settled facts.
+3. **Required Inputs:** Stage 1 Project Charter, initial classroom observations/evidence, textbook/lesson structure, draft problem statement, and known information gaps.
+4. **Human Activities:** Describe the symptom; separate it from the underlying problem; formulate at least three competing causal hypotheses; map supporting and contradicting evidence; rewrite the problem statement.
+5. **AI-Supported Activities:** Act as a *Diagnostic Challenger*—generate rival explanations, surface hidden assumptions, flag thin evidence, expose contradictions, and prompt justification. AI must **not** declare the true cause.
+6. **Recommended Prompts:**
+   > Act as a critical instructional problem-framing partner. Our team has identified the following instructional symptom: [Insert observed symptom]. Do not propose solutions yet. Instead: (1) distinguish symptom from underlying problem, (2) generate at least three competing explanations, (3) identify embedded assumptions, (4) specify evidence that would support or weaken each explanation, (5) surface overlooked alternatives, and (6) formulate questions for human investigation. Label unverified claims as hypotheses; do not invent observations.
+7. **Expected Outputs:** **Six-Part Instructional Problem Profile** (1. Problem Title, 2. Observable Symptoms, 3. Competing Explanations, 4. Evidence and Assumptions, 5. Instructional Consequences, 6. Success Criteria).
+8. **Quality Criteria:** Not a restatement of a symptom; multiple competing hypotheses examined; factual claims tied to sources/evidence; tractable via instructional design; evaluable framing.
+9. **Potential Errors:** Generalizing a single observation; attributing problems to learner deficits; accepting the first AI explanation; pseudo-technical rationalizations; jumping to solutions prematurely.
+10. **Human Verification:** Team defends why the selected framing and evidence justify moving forward.
+11. **Documentation:** Retain initial problem draft, rival hypotheses, evidence notes, final decision, and AI challenge log.
+12. **Conditions for Revision and Progression:** Advance to Stage 3 once the problem is bounded and core uncertainties are logged.
+
+---
+
+## Stage 3. Contextual Needs Analysis
+
+1. **Purpose:** Ground instructional design in verified learner and setting conditions rather than an idealized or hypothetical learner.
+2. **Theoretical Foundation:** Learner analysis, context analysis, needs assessment, and uncertainty management using a four-tier evidence taxonomy:
+
+| Information Type | Definition | Example |
+| :--- | :--- | :--- |
+| **Observed** | Directly seen or recorded | Limited connectivity in lab |
+| **Reported** | Stated by participants or official records | Self-reported difficulty with a concept |
+| **Inferred** | Reasoned interpretation with partial evidence | Potential need for extra guided practice |
+| **Unknown** | Not yet established | Unverified learner preferences |
+
+3. **Required Inputs:** Stage 2 Problem Profile, curriculum documents, verified records, setting constraints (cultural, linguistic, economic, technical), and open questions.
+4. **Human Activities:** Audit five dimensions—Cognitive, Affective (where evidenced), Social-Cultural, Infrastructure, and Institutional.
+5. **AI-Supported Activities:** Build inquiry checklists, spot missing evidence, challenge cultural/cognitive assumptions, analyze constraint trade-offs, and draft scenario variants. AI must **not** invent learner traits or demographics.
+6. **Recommended Prompts:**
+   > Act as a contextual needs-analysis assistant. Using only verified information provided by our team: (1) organize evidence across cognitive, affective, social-cultural, infrastructure, and institutional dimensions, (2) classify observed, reported, inferred, and unknown items, (3) identify evidence gaps, (4) highlight blind spots, (5) propose teacher investigation questions, and (6) explain design implications. Never invent learner characteristics or demographics.
+7. **Expected Outputs:** **Contextual Needs Assessment Report** containing: (a) Needs and Context Matrix (Verified Evidence, Inference, Unknowns, Design Implication across the 5 dimensions), (b) Prioritized Needs Matrix (importance, urgency, tractability), and (c) Evidence Gap Register.
+8. **Quality Criteria:** Needs linked to evidence or explicit inference; unknowns preserved; preferences separated from instructional needs; no deficit labeling.
+9. **Potential Errors:** Fabricating learner personas; over-generalizing; conflating interest with need; ignoring infrastructure limits; treating AI suggestions as field data.
+10. **Human Verification:** Instructor/team verifies evidence vs. inference separation and priority ordering.
+11. **Documentation:** Store report, provenance, confidence markers, and evidence gaps.
+12. **Conditions for Revision and Progression:** Advance to Stage 4 once problem framing and contextual evidence boundaries are clear.
+
+---
+
+## Stage 4. Learning Theory Selection
+
+1. **Purpose:** Select and justify a learning-theory stance (or principled synthesis) that constrains instructional tasks and AI boundaries.
+2. **Theoretical Foundation:** Comparative analysis of **Behaviorism**, **Cognitivism**, and **Constructivism** across learning mechanisms, teacher/learner roles, knowledge formation, feedback function, compatible AI support, AI risks, and contextual limits.
+3. **Required Inputs:** Project Charter, Problem Profile, Contextual Needs Assessment Report, initial goals, content structure, and expected reasoning type.
+4. **Human Activities:** Re-read problem framing; compare theoretical assumptions, strengths, and limits; select primary theory or justified blend; specify implications for AI use.
+5. **AI-Supported Activities:** Act as a *Theory Comparison and Alignment Assistant*—contrast theories against the team's problem, surface misalignments between theory and proposed tasks, flag agency erosion risks, and propose alternatives. Final choice remains human.
+6. **Recommended Prompts:**
+   > Act as a learning-theory comparison and alignment assistant. Using our verified problem profile and needs report: [Insert verified project information]. Compare Behaviorism, Cognitivism, and Constructivism on assumptions, teacher/learner roles, activities, AI support, AI risks, and limitations. Do not select a theory automatically; leave the final decision to the human team.
+7. **Expected Outputs:** **Learning Theory Selection and Alignment Report** with (1) Theory Comparison Matrix (8 dimensions × 3 traditions) and (2) Team Justification Table (selected theory, problem fit, needs fit, expected learning process, AI role, human responsibilities, trade-offs).
+8. **Quality Criteria:** Theory fits verified problem/needs; not chosen out of habit alone; observable in tasks; AI usage consistent with theory; trade-offs recorded.
+9. **Potential Errors:** Box-ticking theory selection; eclectic blending without rationale; reducing theory to slogans; letting AI replace cognitive struggle; mismatched activities.
+10. **Human Verification:** Team defends theoretical alignment and AI boundaries prior to objective drafting.
+11. **Documentation:** Record comparison matrix, final selection, trade-offs, and downstream prompt constraints.
+12. **Conditions for Revision and Progression:** Advance to Stage 5 once the theoretical rationale is defensible.
+
+---
+
+## Stages 5–11 (Summary Baseline Pending Full 12-Part Expansion)
+
+| Stage | Core Focus | Primary Inputs | Expected Output | Human Gate |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Context & project selection** | Curriculum, setting, team roles, scope | Syllabus, constraints `[AUTHOR VERIFICATION REQUIRED]` | Project charter | Feasibility & scope approval |
-| **2. Problem framing** | Symptoms vs. root causes, hypotheses | Context notes, observations | Problem statement | Evidence vs. assumption check |
-| **3. Contextual needs analysis** | Cognitive, affective, cultural, infra needs | Learner/setting brief | Needs summary (no fabricated traits) | Anti-fabrication verification |
-| **4. Learning theory selection** | Epistemic fit & trade-offs | Problem frame, theory options | Theory rationale | Alignment check |
-| **5. Objectives & outcomes** | Measurable, AI-resilient outcomes | Standards, prior drafts | Outcomes table | Anti-shortcut & validity check |
-| **6. Content analysis & sequencing** | Facts, concepts, principles, procedures | Topic materials, copyright status | Sequence map | Rights & fidelity check |
-| **7. Lesson & activity design** | Participation, inquiry, AI scaffolds | Objectives, sequence | Lesson plan draft | Agency & safety review |
-| **8. Differentiation & adaptation** | Accessibility, equity, local constraints | Draft plan, barrier notes | Adaptation addendum | Non-deficit check |
-| **9. Assessment design** | Alignment, fairness, limits | Outcomes, task drafts | Rubric / evidence plan | Anti-automation check |
+| **5. Objectives & outcomes** | Measurable, AI-resilient outcomes | Stage 4 report, standards | Outcomes matrix | Anti-shortcut & alignment check |
+| **6. Content analysis & sequencing** | Facts, concepts, principles, procedures | Outcomes, source materials | Sequence map | Accuracy & copyright check |
+| **7. Lesson & activity design** | Participation, inquiry, scaffolds | Sequence, theory stance | Lesson draft | Agency & safety review |
+| **8. Differentiation & adaptation** | Equity, access, local constraints | Lesson draft, gap register | Adaptation addendum | Non-deficit check |
+| **9. Assessment design** | Formative/summative alignment | Outcomes, tasks | Assessment & rubric plan | Anti-automation check |
 | **10. Peer critique & revision** | Evidence-based review & adjudication | Draft artifact, criteria | Revision & dispute log | Disagreement resolution |
-| **11. Portfolio & dissemination** | Archiving, privacy, attribution | Approved artifacts | Final package | Consent & Q1-boundary check |
-
-## Detailed Stage Protocols (1–11)
-
-### Stage 1. Context and Project Selection
-- **Purpose:** Establish instructional boundaries, team responsibilities, and realistic scope.
-- **Inputs & AI role:** Use AI only to summarize permitted curriculum notes or list candidate framing questions; keep team/roster verification in human hands.
-- **Verification & progression:** Confirm curriculum fit and institutional feasibility before drafting tasks.
-
-### Stage 2. Instructional Problem Framing
-- **Purpose:** Separate surface symptoms (e.g., low participation) from defensible instructional problems.
-- **Inputs & AI role:** AI may generate rival hypotheses; humans must separate observed evidence from assumptions.
-- **Verification & progression:** Reject problem statements that blame learners without evidence.
-
-### Stage 3. Contextual Needs Analysis
-- **Purpose:** Map cognitive, affective, social, cultural, and infrastructure conditions.
-- **Inputs & AI role:** Never let AI invent learner characteristics or demographic profiles; mark missing data explicitly.
-- **Verification & progression:** Proceed only after distinguishing stated needs, inferred needs, and unknowns.
-
-### Stage 4. Learning Theory Selection
-- **Purpose:** Anchor design choices in explicit learning assumptions and trade-offs.
-- **Inputs & AI role:** AI can compare candidate frameworks at a high level; instructors select the fit and document limits.
-- **Verification & progression:** Confirm that subsequent prompts reflect the chosen theory.
-
-### Stage 5. Learning Objectives and Outcomes
-- **Purpose:** Articulate observable outcomes and AI-resilient reasoning tasks.
-- **Inputs & AI role:** AI can draft verb alternatives; humans verify that tasks require authentic reasoning rather than superficial difficulty.
-- **Verification & progression:** Align every outcome with an assessment trace.
-
-### Stage 6. Content Analysis and Instructional Sequencing
-- **Purpose:** Classify and order disciplinary content (facts, concepts, principles, procedures, and local cases).
-- **Inputs & AI role:** AI can propose candidate sequences; humans audit accuracy, balance, and copyright.
-- **Verification & progression:** Ensure prerequisites are explicit before activity drafting.
-
-### Stage 7. Learning Activity and Lesson Design
-- **Purpose:** Build active, inquiry-driven sequences with clear teacher and learner roles.
-- **Inputs & AI role:** AI can generate activity variants; humans protect student agency and classroom pacing.
-- **Verification & progression:** Confirm time allocation and participation equity.
-
-### Stage 8. Differentiation and Contextual Adaptation
-- **Purpose:** Provide alternative routes for access, language, and resource constraints.
-- **Inputs & AI role:** AI can suggest accommodations; humans prevent deficit labeling and verify feasibility.
-- **Verification & progression:** Document why each adaptation was accepted or rejected.
-
-### Stage 9. Assessment Design
-- **Purpose:** Align formative and summative checks with intended reasoning and fairness limits.
-- **Inputs & AI role:** AI may draft rubric language; automated scoring must never serve as final authority.
-- **Verification & progression:** Check construct coverage and scoring transparency.
-
-### Stage 10. Peer Critique and Revision
-- **Purpose:** Subject artifacts to structured review and transparent adjudication.
-- **Inputs & AI role:** AI is not a substitute for peer/instructor adjudication; record disagreements without blind score averaging.
-- **Verification & progression:** Log every substantive revision and any unresolved dispute.
-
-### Stage 11. Final Portfolio and Dissemination
-- **Purpose:** Package durable artifacts while protecting privacy, consent, and unpublished research boundaries.
-- **Inputs & AI role:** AI may assist with formatting/indexing; humans enforce anonymization, licensing, and Q1-data exclusions.
-- **Verification & progression:** Complete final release sign-off prior to publication.
+| **11. Portfolio & dissemination** | Archiving, consent, Q1 boundary | Approved package | Final release record | Privacy & publication sign-off |
