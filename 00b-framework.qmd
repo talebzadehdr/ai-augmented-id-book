@@ -1,3 +1,4 @@
+
 # The AI-Augmented Instructional Design Framework: Architecture, Principles, and Decision Protocols
 
 > **Epistemic Status Note:** This chapter is *retrospectively articulated* from the course design records and *proposed for future testing* where methodological extensions are introduced. It does not claim empirical validation, causal learning gains, or universal generalizability. Any unverified cohort, roster, or technical detail is marked `[AUTHOR VERIFICATION REQUIRED]`.
@@ -46,3 +47,93 @@ flowchart TD
     I -.-> A
     I -.-> C
     E -.-> A
+```
+
+## 1.4 Core Design Principles
+
+The following principles articulate the normative and methodological foundations of the framework. They are intended to guide design decisions across the instructional workflow rather than function as a rigid checklist. Their application should remain sensitive to disciplinary requirements, learner characteristics, and institutional context.
+
+### 1. Human Pedagogical Authority
+
+Human educators retain the authority and responsibility to determine the educational purpose, interpret the relevance of evidence, judge the appropriateness of instructional choices, and approve final design decisions. AI-generated outputs may inform deliberation, but they do not possess pedagogical authority.
+
+**Practical implication:** Learning objectives, assessment standards, interpretations of disciplinary content, and decisions affecting learners must receive meaningful human review and approval. AI recommendations must not be treated as decisions merely because they are fluent, confident, or technically plausible.
+
+### 2. Evidence-Grounded Design
+
+Instructional decisions should be grounded in relevant evidence about learners, disciplinary knowledge, curriculum requirements, and the teaching context. AI-generated claims and suggestions should be treated as provisional until their accuracy and relevance have been examined.
+
+**Practical implication:** Teams should distinguish documented evidence from assumptions, model-generated claims, and unverified interpretations. Important factual, historical, and disciplinary claims require verification against appropriate sources before inclusion in instructional materials.
+
+### 3. Problem-First Design
+
+The design process should begin with a clearly articulated educational problem or learning need rather than with the availability of an AI tool or a desire to use a particular technology. Technology selection and AI-supported activities should follow from the problem being addressed.
+
+**Practical implication:** Before prompting an AI system, teams should specify the instructional problem, the learners affected, the intended learning purpose, and the contextual constraints. If an AI-supported activity does not contribute meaningfully to addressing the identified problem, its inclusion should be reconsidered.
+
+### 4. Theory-Guided Design
+
+Instructional decisions should be informed by relevant learning theories and pedagogical models. AI may help teams explore theoretical perspectives, compare possible applications, or identify inconsistencies, but theoretical selection and interpretation remain human responsibilities.
+
+**Practical implication:** Teams should make explicit how their selected theoretical perspective informs objectives, learning activities, instructional sequencing, and assessment. The mere mention of a theory or the production of theory-related terminology by an AI system does not establish meaningful theoretical alignment.
+
+### 5. Learner Agency Preservation
+
+AI augmentation should strengthen learners' capacity to inquire, reason, interpret, create, and reflect. It should not systematically replace the cognitive activity that an instructional task is intended to develop.
+
+**Practical implication:** Teams should examine whether learners have meaningful opportunities to formulate questions, make initial judgments, explain their reasoning, evaluate AI-generated suggestions, and revise their work. Where appropriate, learners should be required to articulate their own position before consulting AI.
+
+### 6. Iterative Co-Design and Revision
+
+Instructional design should be understood as a recursive process in which human judgment, AI-supported exploration, peer critique, and evidence from evaluation can lead to revision of earlier decisions. The process need not follow a strictly linear sequence.
+
+**Practical implication:** Teams should preserve opportunities to return to problem framing, needs analysis, theoretical alignment, or task design when new evidence or critique reveals weaknesses. Revisions should respond to identifiable issues rather than being made merely to increase the volume of AI-generated content.
+
+### 7. Transparent Documentation and Accountability
+
+The design process should be sufficiently documented to make significant decisions, revisions, AI contributions, and human approvals understandable and open to examination. Documentation supports accountability and enables others to understand how an instructional artifact was developed.
+
+**Practical implication:** Teams should retain relevant versions, record consequential AI-supported contributions, document important verification and revision decisions, and identify the human responsibility for approving shared or final outputs. Documentation should be proportionate to the significance and potential consequences of the design decisions.
+
+## 1.5 Human–AI Responsibility and Decision Governance
+
+Human–AI collaboration in instructional design requires a distinction between **task contribution** and **decision accountability**. AI systems may contribute to analytical, generative, comparative, and critical tasks, but these contributions do not transfer responsibility for educational decisions to the system.
+
+In this framework, human accountability remains attached to the people responsible for the design and its approval. The following matrix specifies a proposed allocation of contributions and responsibilities across ten design domains. It is a methodological articulation of the framework, not a claim that every contribution or decision pathway was implemented identically during the original course.
+
+### Responsibility Allocation Matrix
+
+| Design Domain | Potential AI Task Contribution | Human Decision Accountability |
+| :--- | :--- | :--- |
+| **1. Problem Framing** | Generate alternative formulations of an instructional problem; identify possible assumptions, ambiguities, or overlooked dimensions. | Define and justify the educational problem, determine its contextual relevance, and approve its final framing. |
+| **2. Needs Analysis** | Organize available learner and contextual information; suggest possible learning needs, gaps, or questions for further investigation. | Interpret the evidence, distinguish verified findings from assumptions, and determine which needs are educationally significant. |
+| **3. Theory Selection** | Identify potentially relevant theories, summarize theoretical perspectives, and compare possible connections to the instructional problem. | Select and justify the theoretical foundation and determine whether it meaningfully informs the design. |
+| **4. Learning Objectives** | Draft alternative objectives, examine their clarity, and suggest possible alignment with learning activities and assessment. | Approve the objectives, ensure their educational appropriateness, and retain responsibility for their alignment with intended learning. |
+| **5. Content Design** | Generate draft explanations, examples, outlines, and alternative representations of disciplinary content. | Verify accuracy, disciplinary fidelity, cultural sensitivity, and contextual appropriateness before approving content. |
+| **6. Learning Activities** | Suggest activity structures, inquiry prompts, collaborative tasks, and alternative instructional sequences. | Select, adapt, or reject activities based on pedagogical purpose, feasibility, learner needs, and preservation of learner agency. |
+| **7. Differentiation** | Propose alternative explanations, scaffolds, task variations, and possible accessibility supports. | Determine whether proposed adaptations are appropriate, equitable, inclusive, and responsive to actual learner needs. |
+| **8. Assessment** | Draft assessment items, rubrics, feedback prompts, and possible alignment checks. | Approve assessment criteria, judge their validity and fairness, interpret learner performance, and retain responsibility for consequential assessment decisions. |
+| **9. Peer Adjudication** | Organize feedback, identify recurring comments, compare alternative interpretations, and suggest issues requiring further discussion. | Evaluate the quality of peer feedback, resolve disagreements, determine which revisions are justified, and approve adjudicated outcomes. |
+| **10. Dissemination** | Assist with editing, formatting, summarization, and preparation of materials for sharing. | Verify the final artifact, determine whether it is appropriate for release, address attribution and privacy considerations, and authorize dissemination. |
+
+The matrix establishes a governing distinction: **AI may contribute to the performance of a task, but it does not assume accountability for the decision made through that task.** Human responsibility is particularly important where decisions affect learner opportunities, assessment outcomes, disciplinary interpretation, privacy, or public representation.
+
+### Human Decision Pathways
+
+AI-supported suggestions and outputs should be subject to explicit human evaluation. The framework identifies four possible decision pathways:
+
+1. **Accept:** A suggestion may be accepted when it is sufficiently accurate, relevant, contextually appropriate, and consistent with the instructional purpose. Acceptance remains a human decision; it does not imply that AI output is inherently authoritative.
+
+2. **Adapt:** A suggestion may be modified when it contains a useful contribution but requires contextualization, correction, clarification, or alignment with the selected pedagogical approach. Adaptation may involve substantial revision rather than superficial editing.
+
+3. **Reject:** A suggestion should be rejected when it is inaccurate, unsupported, irrelevant, pedagogically inappropriate, culturally insensitive, inconsistent with disciplinary standards, or incompatible with learner agency and ethical requirements. Rejection is a legitimate outcome of responsible AI use, not evidence of failed collaboration.
+
+4. **Escalate:** A suggestion or decision should be escalated when it raises unresolved factual, ethical, disciplinary, privacy, accessibility, or institutional concerns that exceed the authority or expertise of the immediate design team. Escalation may involve consultation with the course instructor, subject-matter specialists, institutional authorities, or other appropriate human reviewers.
+
+These pathways are not necessarily sequential stages. They are alternative responses that may be used at different points in the design process. A decision to adapt or accept an AI-supported contribution may be followed by further verification, while an escalated issue may return to the design team for reconsideration after human review.
+
+### Governance Principle
+
+The four pathways operationalize the framework's central governance principle: **AI contributions remain contestable, and consequential instructional decisions remain subject to human judgment and accountability.**
+
+The allocation of responsibility described in this section is proposed as an explicit governance model for the framework. It should not be read as a retrospective claim that all ten domains, all four pathways, or every approval procedure were formally specified or systematically documented in the original course implementation. Their purpose is to make the framework more transparent, operationally interpretable, and open to future testing across instructional contexts.
