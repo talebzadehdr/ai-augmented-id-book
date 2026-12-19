@@ -1,32 +1,30 @@
 project:
   type: book
-  output-dir: docs
+  output-dir: _site
 
 book:
   title: "AI-Augmented Instructional Design in Social Studies"
-  subtitle: "A Reproducible Protocol of Open Readings, Scaffolding Prompts, and Peer Critique"
+  subtitle: "A Reproducible Methodological Framework and Operational Protocol"
   author: "Hossein Talebzadeh"
-  language: en
+  date: "2026"
+  site-url: "https://talebzadehdr.github.io/ai-augmented-id-book/"
+  repo-url: "https://github.com/talebzadehdr/ai-augmented-id-book"
+  repo-branch: main
+  repo-actions: [edit, issue]
+
   chapters:
     - index.qmd
     - 00b-framework.qmd
     - 00c-operational-protocol.qmd
-    - 00-protocol.qmd
-    - 01-redefining-id.qmd
-    - 02-problem-and-needs.qmd
-    - 03-objectives-and-content.qmd
-    - 04-concepts-and-causality.qmd
-    - 05-evaluation-and-critique.qmd
-    - 06-identity-and-dissemination.qmd
     - 07-assessment-validity.qmd
     - 08-dbr-and-evidence.qmd
     - 09-transferability.qmd
+
   appendices:
-    - google-form-schema.qmd
-    - prompt-bank.qmd
-    - capstone-portfolio-guide.qmd
     - 10-toolkit-appendices.qmd
     - references.qmd
+
+bibliography: references.bib
 
 format:
   html:
@@ -34,4 +32,4 @@ format:
     toc: true
     toc-depth: 3
     number-sections: true
-    code-copy: true
+    code-fold: false
