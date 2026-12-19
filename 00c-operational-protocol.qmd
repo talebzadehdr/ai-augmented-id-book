@@ -1,6 +1,10 @@
 # Operational Protocol: From Instructional Problem to Evaluated Learning Design
 
-> **Epistemic Status Note:** This chapter is *retrospectively articulated* from the course design records and *proposed for future testing* where expanded into full 12-component stage specifications. It is designed to answer *how* another instructor can execute the workflow without duplicating classroom narrative chapters or exposing unpublished Q1 student data.
+> **Epistemic Status Note:** This chapter presents a fully specified eleven-stage operational protocol, retrospectively articulated from the documented architecture and practices of the course. Each stage is described through a consistent twelve-component structure, covering its purpose, theoretical foundation, inputs, human and AI-supported activities, prompts, expected outputs, quality criteria, potential errors, human verification, documentation, and progression conditions.
+>
+> The protocol should not be interpreted as evidence that every component was implemented identically or in full during the original course. Some elements formalize practices documented in the implementation, while others represent methodological extensions designed to make the workflow more explicit, reproducible, and open to future testing.
+>
+> The protocol has not yet undergone independent validation, and this chapter does not claim demonstrated causal learning gains or established effectiveness across different institutional and disciplinary contexts.
 
 ## End-to-End Output Chain (Stages 1–11)
 
@@ -39,9 +43,9 @@ Every stage in this protocol uses the same twelve elements:
 
 1. **Purpose:** Establish a realistic, bounded instructional design scope aligned with official curriculum sources, available time, resources, and team capacity.
 2. **Theoretical Foundation:**
-   - *Context-bound instructional design:* Design decisions are meaningful only within their implementation setting.
-   - *Scope definition:* Boundaries must allow drafting, review, and evaluation within the course window.
-   - *Design feasibility:* Pedagogical quality depends on operational viability as well as conceptual appeal.
+  - *Context-bound instructional design:* Design decisions are meaningful only within their implementation setting.
+  - *Scope definition:* Boundaries must allow drafting, review, and evaluation within the course window.
+  - *Design feasibility:* Pedagogical quality depends on operational viability as well as conceptual appeal.
 3. **Required Inputs:**
 
 | Input | Description |
