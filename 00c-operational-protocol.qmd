@@ -2,12 +2,19 @@
 
 > **Epistemic Status Note:** This chapter is *retrospectively articulated* from the course design records and *proposed for future testing* where expanded into full 12-component stage specifications. It is designed to answer *how* another instructor can execute the workflow without duplicating classroom narrative chapters or exposing unpublished Q1 student data.
 
-## End-to-End Output Chain (Stages 1–4)
+## End-to-End Output Chain (Stages 1–11)
 
 1. **Stage 1 — Instructional Project Charter:** What scope, curriculum unit, constraints, and team roles define the project?
 2. **Stage 2 — Six-Part Instructional Problem Profile:** What underlying problem—distinct from surface symptoms—is being addressed, and what competing hypotheses exist?
 3. **Stage 3 — Contextual Needs Assessment Report:** Under which verified conditions, uncertainties, and barriers does the problem sit?
-4. **Stage 4 — Learning Theory Selection and Alignment Report:** Which learning theory (or justified synthesis) governs task design and AI boundaries in subsequent stages?
+4. **Stage 4 — Learning Theory Selection and Alignment Report:** Which learning theory (or justified synthesis) governs task design and AI boundaries?
+5. **Stage 5 — AI-Resilient Outcomes Matrix:** What observable, measurable outcomes must learners achieve without AI shortcuts?
+6. **Stage 6 — Content Sequencing Map:** How are concepts, prerequisites, and contested interpretations ordered within real time limits?
+7. **Stage 7 — Lesson & Activity Blueprint:** How do inquiry tasks, scaffolds, and AI checkpoints preserve learner agency?
+8. **Stage 8 — Differentiation & Equity Addendum:** How is the design adapted for diverse access, infrastructure, and learner needs without deficit framing?
+9. **Stage 9 — Assessment & Rubric Plan:** How are formative and summative judgments aligned to outcomes and protected from automation?
+10. **Stage 10 — Revision & Dispute Log:** How are peer critique, adjudication, and conflicting evaluations resolved with evidence?
+11. **Stage 11 — Final Release Record:** How are approved artifacts archived, consented, and separated from unpublished research data?
 
 ## Standard 12-Component Stage Template
 
@@ -122,14 +129,126 @@ Every stage in this protocol uses the same twelve elements:
 
 ---
 
-## Stages 5–11 (Summary Baseline Pending Full 12-Part Expansion)
+## Stage 5. Objectives and AI-Resilient Learning Outcomes
 
-| Stage | Core Focus | Primary Inputs | Expected Output | Human Gate |
-| :--- | :--- | :--- | :--- | :--- |
-| **5. Objectives & outcomes** | Measurable, AI-resilient outcomes | Stage 4 report, standards | Outcomes matrix | Anti-shortcut & alignment check |
-| **6. Content analysis & sequencing** | Facts, concepts, principles, procedures | Outcomes, source materials | Sequence map | Accuracy & copyright check |
-| **7. Lesson & activity design** | Participation, inquiry, scaffolds | Sequence, theory stance | Lesson draft | Agency & safety review |
-| **8. Differentiation & adaptation** | Equity, access, local constraints | Lesson draft, gap register | Adaptation addendum | Non-deficit check |
-| **9. Assessment design** | Formative/summative alignment | Outcomes, tasks | Assessment & rubric plan | Anti-automation check |
-| **10. Peer critique & revision** | Evidence-based review & adjudication | Draft artifact, criteria | Revision & dispute log | Disagreement resolution |
-| **11. Portfolio & dissemination** | Archiving, consent, Q1 boundary | Approved package | Final release record | Privacy & publication sign-off |
+1. **Purpose:** Formulate observable, measurable, and AI-resilient learning outcomes aligned with the selected theoretical stance and curriculum boundaries.
+2. **Theoretical Foundation:** Constructive alignment, cognitive progression (e.g., Bloom/SOLO), and *anti-shortcut validity*—ensuring learners cannot simulate mastery through unexamined AI output.
+3. **Required Inputs:** Stage 4 Learning Theory Selection and Alignment Report, official curriculum standards, target unit scope, and Stage 3 Evidence Gap Register.
+4. **Human Activities:** Define conceptual and analytical outcomes; separate foundational literacy from higher-order sociological reasoning; specify where AI is disallowed, constrained, or audited.
+5. **AI-Supported Activities:** Suggest measurable verbs, flag ambiguous phrasing, and stress-test whether a chatbot could bypass the intended competency. AI must **not** lower standards to fit tool convenience.
+6. **Recommended Prompts:**
+   > Act as an instructional-alignment reviewer. Using our Stage 4 rationale and curriculum unit [Insert unit], draft measurable learning outcomes across knowledge, analysis, and critique. For each outcome, identify: (1) observable evidence of mastery, (2) AI-shortcut vulnerabilities, and (3) an anti-shortcut verification task. Do not invent curriculum mandates.
+7. **Expected Outputs:** **AI-Resilient Outcomes Matrix** (Outcome ID, Target Standard, Observable Behavior, Allowed/Restricted AI Boundary, Verification Artifact).
+8. **Quality Criteria:** Actionable verbs; traceable to Stages 3–4; explicit AI boundaries; assessable without exposing unpublished Q1/student data.
+9. **Potential Errors:** Vague "understand/appreciate" goals; outsourcing core cognitive demand to AI; copying generic syllabi verbatim; unverified difficulty jumps.
+10. **Human Verification:** Instructor and team verify alignment between outcomes, theoretical stance, and anti-shortcut checks.
+11. **Documentation:** Record final outcomes matrix, rejected drafts, and AI-boundary rationales.
+12. **Conditions for Revision and Progression:** Advance to Stage 6 only when every outcome has a clear artifact and explicit AI-use rule.
+
+---
+
+## Stage 6. Content Analysis and Sequencing
+
+1. **Purpose:** Decompose curriculum content into structured knowledge units and sequence them logically to protect working memory and conceptual coherence.
+2. **Theoretical Foundation:** Cognitive load management (intrinsic, extraneous, germane load), conceptual hierarchy, prerequisite mapping, and *Reverse PCK* alignment.
+3. **Required Inputs:** Stage 5 Outcomes Matrix, official textbook/sources, Stage 3 Evidence Gap Register, and session count/time budget.
+4. **Human Activities:** Map facts, concepts, principles, and procedures; order prerequisites; flag contested sociological interpretations; mark sections requiring primary-source verification.
+5. **AI-Supported Activities:** Propose candidate concept maps, detect missing prerequisite links, and highlight pacing bottlenecks. AI must **not** invent citations or overwrite official curriculum sequencing.
+6. **Recommended Prompts:**
+   > Act as a curriculum-sequencing analyst. Given these learning outcomes [Insert outcomes] and time budget [Insert sessions/minutes], propose a sequenced content map distinguishing prerequisites, core concepts, and case applications. Flag potential cognitive overload points and missing source checks. Keep all claims anchored to provided inputs.
+7. **Expected Outputs:** **Content Sequencing Map** (Sequence Order, Unit/Concept, Prerequisite Dependencies, Estimated Time, Source Verification Status).
+8. **Quality Criteria:** Acyclic and realistic dependencies; pacing matches available hours; contested issues remain visible; no fabricated textbook claims.
+9. **Potential Errors:** Encyclopedic cramming; skipping foundational terms; conflating sequence with difficulty; ignoring source-provenance gaps.
+10. **Human Verification:** Team audits sequence logic, time realism, and source fidelity.
+11. **Documentation:** Archive sequencing table, cut/deferred topics, and provenance notes.
+12. **Conditions for Revision and Progression:** Advance to Stage 7 once the sequence fits the schedule and key dependencies are resolved.
+
+---
+
+## Stage 7. Lesson and Activity Design
+
+1. **Purpose:** Translate the sequenced content and theoretical stance into structured learning tasks, scaffolds, and collaborative workflows.
+2. **Theoretical Foundation:** Active inquiry, scaffolded fading, learner agency preservation, and *Human-AI Co-thinking* boundaries (keeping critique and adjudication human-owned).
+3. **Required Inputs:** Stage 6 Content Sequencing Map, Stage 4 theory rationale, Stage 5 AI boundaries, and classroom/LMS constraints.
+4. **Human Activities:** Design hooks, inquiry prompts, team roles, and progressive scaffolds; define checkpoints where learners must reason before consulting AI.
+5. **AI-Supported Activities:** Generate alternative activity formats, draft rubric-aligned case stems, and simulate student misconceptions for stress-testing. AI must **not** finalize unvetted classroom handouts as authoritative.
+6. **Recommended Prompts:**
+   > Act as a learning-activity designer. Using our sequence map [Insert sequence] and AI boundaries [Insert rules], draft a lesson workflow with: (1) entry hook, (2) guided inquiry/team task, (3) structured AI-interaction checkpoint, and (4) synthesis debrief. Highlight where learner agency could be undermined and how to guard it.
+7. **Expected Outputs:** **Lesson & Activity Blueprint** (Time-boxed Phases, Learner/Team Roles, AI-Interaction Rules, Scaffolds & Fading Plan, Required Deliverables).
+8. **Quality Criteria:** Clear timing; active cognitive struggle preserved; AI rules enforceable in real classrooms; inclusive participation paths.
+9. **Potential Errors:** Over-scripting every minute; passive AI copy-paste loops; unstated group roles; neglecting transition/debrief time.
+10. **Human Verification:** Instructor and team run a walk-through check against feasibility, agency, and theory fit.
+11. **Documentation:** Store lesson blueprint, prompt/rule constraints, and pre-pilot revision notes.
+12. **Conditions for Revision and Progression:** Advance to Stage 8 once activities, scaffolds, and AI checkpoints are coherent and ready for equity/adaptation review.
+
+---
+
+## Stage 8. Differentiation and Adaptation
+
+1. **Purpose:** Adapt tasks, materials, and AI workflows to verified learner diversity and real-world infrastructure constraints without lowering cognitive expectations.
+2. **Theoretical Foundation:** Universal Design for Learning (UDL), equity-oriented pedagogy, non-deficit framing, and low-resource feasibility.
+3. **Required Inputs:** Stage 7 Lesson & Activity Blueprint, Stage 3 Contextual Needs Report, and Evidence Gap Register.
+4. **Human Activities:** Identify barriers (connectivity, device access, language, prior knowledge); design flexible pathways and offline fallbacks; verify adaptations do not stigmatize learners.
+5. **AI-Supported Activities:** Suggest multiple representations of concepts, draft low-bandwidth alternatives, and check reading-level variations. AI must **not** assign deficit labels or stereotype learner groups.
+6. **Recommended Prompts:**
+   > Act as an equity and accessibility reviewer. Review this lesson blueprint [Insert blueprint] against these verified constraints [Insert constraints]. Suggest concrete adaptations for low-connectivity, limited-device, and varied-prior-knowledge settings while preserving the core learning outcomes. Do not make assumptions about learner demographics.
+7. **Expected Outputs:** **Adaptation Addendum** (Identified Barrier, Affected Phase, Adaptive Alternative, Offline Fallback, Preserved Core Outcome).
+8. **Quality Criteria:** Core rigor retained across pathways; offline/low-tech options realistic; zero deficit language; directly linked to verified constraints.
+9. **Potential Errors:** Watering down outcomes; assuming universal high-speed access; superficial translation without conceptual adaptation; labeling learners.
+10. **Human Verification:** Instructor confirms equity, feasibility, and non-deficit tone of every adaptation.
+11. **Documentation:** Archive adaptation matrix, fallback materials, and equity review notes.
+12. **Conditions for Revision and Progression:** Advance to Stage 9 once every barrier in the Needs Report has a feasible, rigor-preserving response.
+
+---
+
+## Stage 9. Assessment Design
+
+1. **Purpose:** Design formative and summative assessment instruments and rubrics aligned with outcomes and resilient to unexamined AI automation.
+2. **Theoretical Foundation:** Constructive alignment, Classical Test Theory (CTT) / content validity principles (CVR/CVI where applicable), rubric transparency, and growth-oriented feedback.
+3. **Required Inputs:** Stage 5 AI-Resilient Outcomes Matrix, Stage 7 Lesson Blueprint, and Stage 8 Adaptation Addendum.
+4. **Human Activities:** Construct authentic tasks and clear scoring rubrics; define weighting between process evidence and final product; set anti-automation checks and oral/peer verification steps.
+5. **AI-Supported Activities:** Check alignment between items and outcomes, propose distractor rationales or edge-case rubric descriptors, and test if items are trivially solvable by AI. AI must **not** issue final unreviewed grades.
+6. **Recommended Prompts:**
+   > Act as an assessment-validity reviewer. Evaluate this draft assessment task and rubric [Insert draft] against these learning outcomes [Insert outcomes]. Check for: (1) alignment gaps, (2) ambiguous scoring criteria, (3) vulnerability to unexamined AI generation, and (4) ways to capture authentic student reasoning. Do not assign grades or invent psychometric data.
+7. **Expected Outputs:** **Assessment & Rubric Plan** (Assessment Matrix, Scoring Rubrics, Formative Checkpoints, Anti-Automation Verification Rules, Feedback Protocol).
+8. **Quality Criteria:** Transparent criteria; direct outcome mapping; balanced process/product evidence; reliable scoring descriptors; zero reliance on opaque AI detectors alone.
+9. **Potential Errors:** Misaligned items; subjective rubric adjectives ("good", "creative"); grading solely on AI-detector scores; overwhelming grading load.
+10. **Human Verification:** Instructor reviews rubric validity, scoring consistency, and alignment before classroom release.
+11. **Documentation:** Store assessment blueprints, rubric versions, and alignment/validity audit notes.
+12. **Conditions for Revision and Progression:** Advance to Stage 10 once instruments and rubrics are complete, fair, and defensible.
+
+---
+
+## Stage 10. Peer Critique and Revision
+
+1. **Purpose:** Execute structured, evidence-based peer critique and adjudication to revise instructional artifacts before final release.
+2. **Theoretical Foundation:** Comparative Adjudication Protocol (CAP), formative peer review, epistemic verification (catching AI hallucinations against primary sources), and transparent decision rules (`Accept`, `Adapt`, `Reject`, `Escalate`).
+3. **Required Inputs:** Complete draft instructional package (Stages 1–9), Stage 9 rubric criteria, and peer/jury critique notes.
+4. **Human Activities:** Conduct structured peer critique; verify claims against source PDFs/standards; adjudicate conflicting feedback using evidence; apply approved revisions.
+5. **AI-Supported Activities:** Summarize recurring critique themes, highlight internal contradictions across documents, and verify checklist completeness. AI must **not** override human adjudication or fabricate source verification.
+6. **Recommended Prompts:**
+   > Act as a revision-adjudication assistant. Compare this draft artifact [Insert excerpt] with these peer critique comments [Insert comments] and quality criteria [Insert criteria]. Organize feedback into: (1) evidence-backed issues requiring revision, (2) subjective preferences, and (3) conflicts requiring human adjudication. Label each item Accept/Adapt/Reject/Escalate as a suggestion only.
+7. **Expected Outputs:** **Revision & Dispute Log** (Critique Item, Evidence Source, Decision [`Accept`/`Adapt`/`Reject`/`Escalate`], Action Taken, Responsible Member).
+8. **Quality Criteria:** Every major change traceable to evidence; hallucinations caught and corrected; minority/conflicting views documented rather than erased.
+9. **Potential Errors:** Accepting all AI/peer edits uncritically; dismissing valid critique defensively; failing to verify revised claims against primary texts.
+10. **Human Verification:** Instructor/jury signs off on disputed items and verifies final factual accuracy against sources.
+11. **Documentation:** Retain pre-revision drafts, adjudication logs, hallucination audits, and final changelog.
+12. **Conditions for Revision and Progression:** Advance to Stage 11 once all critical issues and escalated disputes are resolved.
+
+---
+
+## Stage 11. Portfolio and Dissemination
+
+1. **Purpose:** Curate, archive, and responsibly share the approved instructional design package while strictly protecting participant privacy and unpublished research boundaries.
+2. **Theoretical Foundation:** Open educational stewardship, research ethics, consent boundaries, reproducible documentation, and publication integrity (separating public pedagogical protocols from unpublished Q1 datasets).
+3. **Required Inputs:** Approved final package (Stages 1–10), consent/anonymization checklist, version history, and publication boundary rules.
+4. **Human Activities:** Strip personally identifiable data and unpublished empirical telemetry; finalize metadata/citations; verify open licensing or institutional permissions; publish approved artifacts.
+5. **AI-Supported Activities:** Check formatting consistency, verify broken links/missing references, and draft plain-language public summaries. AI must **not** clear privacy/ethics compliance or decide publication eligibility.
+6. **Recommended Prompts:**
+   > Act as a documentation and publication-readiness auditor. Review this final package outline [Insert outline] for: (1) missing metadata or citation fields, (2) structural inconsistencies, and (3) potential spots where raw data or student identifiers could accidentally leak. Do not approve ethics or copyright compliance; flag items for human sign-off.
+7. **Expected Outputs:** **Final Release Record** (Public Artifact Manifest, Anonymization & Privacy Checklist, Citation/License Metadata, Excluded Unpublished Data Boundary Statement).
+8. **Quality Criteria:** Reproducible by another instructor; zero leaked student IDs or raw Q1 manuscript data; clean citations; explicit epistemic labels preserved.
+9. **Potential Errors:** Accidentally publishing raw classroom datasets; missing consent/attribution; leaving placeholder text or dead links in public releases.
+10. **Human Verification:** Instructor executes final privacy, ethics, and publication-boundary sign-off prior to deployment.
+11. **Documentation:** Archive release tag, changelog, citation file (`CITATION.cff`), and restricted offline backups of empirical records.
+12. **Conditions for Revision and Progression:** Stage 11 completes one design cycle; post-implementation evidence feeds back into Stage 1 or Stage 2 for the next iteration.
