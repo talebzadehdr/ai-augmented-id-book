@@ -1,96 +1,183 @@
-# Appendix Toolkit: Schemas, Decision Logs, Rubric, and Glossary
+# Toolkit Appendices: Blank Reproducible Schemas (Stages 1–11)
 
-> **Epistemic Status Note:** This appendix compiles operational schemas, checklists, and definitions derived from the course design records (*retrospectively articulated*) and proposed methodological extensions (*proposed for future testing*). Raw student responses, identifiable records, and unpublished Q1 analyses remain excluded.
+> **Epistemic Status Note:** All schemas in this appendix are blank, reproducible templates *retrospectively articulated* from the course architecture and *proposed for future testing* by external instructors. No student identifiers, raw classroom datasets, or unpublished Q1 manuscript telemetry are included.
 
-## Appendix A. Instrument and Documentation Schemas
+This appendix provides the fillable artifact linked to every stage of `00c-operational-protocol.qmd`. Each template is designed to be copied into a team workspace, completed sequentially, and audited at the corresponding Human Gate.
 
-Use blank templates rather than publishing student submissions:
+---
 
-| Stage / Record | Purpose | Required Blank Fields | Privacy / Verification Gate |
-| :--- | :--- | :--- | :--- |
-| Project selection | Scope & team roles | Course/section ID `[AUTHOR VERIFICATION REQUIRED]`, topic, constraints | Confirm syllabus fit |
-| Problem framing | Separate symptoms from causes | Observed issue, rival hypotheses, evidence vs. assumption tags | Instructor check |
-| Needs analysis | Document local conditions | Learner/setting notes, missing-data markers | No AI-fabricated profiles |
-| Theory selection | Anchor pedagogical logic | Selected theory, trade-offs, rationale | Alignment check |
-| Objective & content design | Align outcomes & sequence | Outcomes, content types, copyright status | Rights & clarity check |
-| Lesson & differentiation | Pacing & inclusive variants | Activities, roles, accessibility adjustments | Non-deficit check |
-| Assessment & peer review | Alignment & critique notes | Criteria, evidence, revision responses | No automated final scoring |
-| AI interaction log | Traceable model usage | Date, provider, model/version (or unrecorded), task, prompt ID, input source, output summary, decision, edits, verification | Exclude private/Q1 data |
+## Appendix A. Instructional Project Charter (Stage 1)
 
-## Appendix B. Consolidated Prompt Bank Metadata
+| Field | Team Entry (Leave Blank in Public Release) |
+| :--- | :--- |
+| **Project Title** | |
+| **Official Curriculum Source** | Textbook / standard / syllabus title and edition |
+| **Subject & Grade/Cohort** | |
+| **Target Unit / Lesson** | |
+| **Initial Problem or Opportunity** | Brief factual statement |
+| **Overarching Project Goal** | |
+| **Expected Final Deliverable** | |
+| **In-Scope Boundaries** | |
+| **Out-of-Scope Boundaries** | |
+| **Human, Digital & Physical Resources** | |
+| **Real Time Constraints** | Actual design and delivery window |
+| **Initial Success Criteria** | |
+| **Team Members & Initial Roles** | |
+| **Human Gate Sign-Off (Instructor/Team)** | `[ ] Approved   [ ] Revise` — Date: |
 
-Every prompt in the repository should record:
+---
 
-- **Prompt ID & stage** (e.g., `P-OBJ-02`, linked to operational stages 1–11).
-- **Intended purpose & theoretical basis** (explicitly stating learning assumptions).
-- **Input requirements & expected output** (anonymized/blank context only).
-- **Human verification checklist & known limitations** (hallucination risks, bias checks, revision triggers).
+## Appendix B. Six-Part Instructional Problem Profile (Stage 2)
 
-## Appendix C. Capstone Portfolio Specification
-
-Verify chapter counts and deliverables against the official course syllabus (`[AUTHOR VERIFICATION REQUIRED]`):
-
-- **Purpose & required content:** Traceable progression from problem framing to evaluated instructional design.
-- **Evidence & quality criteria:** Versioned drafts, audit notes, and peer-adjudication records; portfolios document design decisions, not proven learning gains.
-- **Revision & ethics requirements:** Documented responses to critique, copyright/licensing notes, and privacy sign-off.
-
-## Appendix D. Core Design Principles Checklist
-
-- [ ] Human pedagogical authority preserved (no unreviewed AI-authored lessons).
-- [ ] Contextual constraints and limits explicitly recorded.
-- [ ] Learning theory informs prompts and task structure.
-- [ ] Iterative revisions and rationales retained.
-- [ ] Claims separated from verified evidence.
-- [ ] Critical AI audit completed before adoption.
-- [ ] Provenance, logs, and publication boundaries documented.
-- [ ] Peer critique incorporated into revision history.
-
-## Appendix E. Human–AI Decision and Verification Templates
-
-| Decision | Entry Condition | Required Record |
+| Section | Team Entry | Evidence Status (`Observed` / `Reported` / `Inferred` / `Unknown`) |
 | :--- | :--- | :--- |
-| **Accept** | Accurate, aligned, and context-appropriate | Log ID, verifier, date |
-| **Adapt** | Usable core with targeted gaps | Record edits, rationale, re-check |
-| **Reject** | Inaccurate, misaligned, or unsafe | Discard output; note failure mode |
-| **Escalate** | Disputed fit, ethics, or policy risk | Route to instructor/specialist |
+| **1. Problem Title** | | |
+| **2. Observable Symptoms** | What is directly seen or logged? | |
+| **3. Competing Explanations (≥3)** | **H1:** <br>**H2:** <br>**H3:** | |
+| **4. Evidence & Assumptions** | Supporting evidence, contradicting evidence, and unverified assumptions for H1–H3 | |
+| **5. Instructional Consequences** | Why this matters for learning if left unaddressed | |
+| **6. Success Criteria** | Observable indicators of improvement | |
 
-## Appendix F. Peer Critique and Adjudication Templates
+**AI Diagnostic Challenger Log:** Summarize key counter-questions raised by AI and why the human team retained or rejected each hypothesis.
 
-- **Independent review & evidence record:** Strength, weakness, supporting evidence, proposed edit, clarifying question.
-- **Disagreement & adjudication log:** Criterion, competing interpretations, evidence examined, final decision, rationale (no blind averaging of discrepant scores).
-- **Revision log:** Artifact section, change made, status (`Implemented` / `Deferred` / `Rejected`).
+---
 
-## Appendix G. Analytic Assessment Rubric (Adaptable)
+## Appendix C. Contextual Needs Assessment Report (Stage 3)
 
-Weights are omitted intentionally; calibrate locally before any summative or research use:
+### C.1. Needs and Context Matrix
 
-| Dimension | Limited | Developing | Proficient | Advanced |
+| Dimension | Verified Evidence (`Observed` / `Reported`) | Cautious Inference (`Inferred`) | Unknowns (`Unknown`) | Design Implication |
 | :--- | :--- | :--- | :--- | :--- |
-| Theoretical & conceptual alignment | Disconnected or contradictory | Partial/implicit links | Coherent alignment | Explicit, critically justified alignment |
-| Problem framing & needs analysis | Unexamined assumptions | Surface symptoms only | Evidence-grounded framing | Nuanced context & rival hypotheses |
-| Objectives & instructional fit | Vague or misaligned | Uneven mapping | Clear, aligned outcomes | Rigorous, AI-resilient alignment |
-| Contextual & learner responsiveness | Ignores constraints/equity | Basic adaptations | Context-aware adjustments | Principled, inclusive differentiation |
-| Assessment & evidence alignment | Misaligned or unstated | Basic checks | Coherent formative/summative fit | Defensible validity argument |
-| Critical AI auditing & decisions | Unaudited AI output | Ad-hoc checks | Documented audit & routing | Rigorous verification & limits |
-| Coherence & usability | Fragmented or incomplete | Readable with gaps | Clear, usable package | Publication-ready, reproducible |
+| **Cognitive** | | | | |
+| **Affective** | | | | |
+| **Social-Cultural** | | | | |
+| **Infrastructure** | | | | |
+| **Institutional** | | | | |
 
-## Appendix H. Implementation Readiness Checklist
+### C.2. Prioritized Needs Matrix
 
-- [ ] Institutional authorization and syllabus alignment confirmed.
-- [ ] LMS/repository and backup workflows operational.
-- [ ] Accessibility, copyright, and privacy/consent rules verified.
-- [ ] Instructor and TA capacity allocated for review and adjudication.
+| Need ID | Dimension | Priority (`High` / `Medium` / `Low`) | Urgency | Tractability via ID | Linked Evidence ID |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| N1 | | | | | |
+| N2 | | | | | |
+| N3 | | | | | |
 
-## Appendix I. Glossary
+### C.3. Evidence Gap Register
 
-- **AI-Augmented Instructional Design:** Human-governed iterative design using AI for drafting and stress-testing under explicit approval gates.
-- **Human–AI Co-Design:** Collaborative drafting where humans retain authority over goals, ethics, and final artifacts.
-- **Human Pedagogical Authority:** Educator accountability for instructional decisions, overrides, and release.
-- **Teacher Agency:** Capacity of educators to exercise informed, context-sensitive judgment.
-- **AI-Resilient Learning Outcomes:** Objectives requiring authentic reasoning and process evidence rather than unexamined output.
-- **Contextual Grounding:** Anchoring design in verified local learners, culture, and constraints.
-- **Peer Critique:** Structured, evidence-based review of artifacts by peers.
-- **Adjudication:** Formal resolution of conflicting judgments using evidence and criteria.
-- **Reflective Redesign:** Iterative revision informed by critique and documented limitations.
-- **Reproducibility:** Ability to regenerate documented outputs from open files and schemas.
-- **Transferability:** Degree to which principles adapt meaningfully to new settings.
+| Gap ID | Missing Information | Why It Matters | Proposed Investigation Step | Status (`Open` / `Closed`) |
+| :--- | :--- | :--- | :--- | :--- |
+| G1 | | | | |
+| G2 | | | | |
+
+---
+
+## Appendix D. Learning Theory Selection and Alignment Report (Stage 4)
+
+### D.1. Theory Comparison Matrix
+
+| Dimension | Behaviorism | Cognitivism | Constructivism |
+| :--- | :--- | :--- | :--- |
+| **View of Learning** | | | |
+| **Teacher Role** | | | |
+| **Learner Role** | | | |
+| **Knowledge Formation** | | | |
+| **Feedback Function** | | | |
+| **Appropriate AI Support** | | | |
+| **AI-Related Risks** | | | |
+| **Contextual Limitations** | | | |
+
+### D.2. Team Justification Table
+
+| Decision Element | Team Justification |
+| :--- | :--- |
+| **Selected Theory (or Justified Blend)** | |
+| **Connection to Problem Profile (Stage 2)** | |
+| **Connection to Needs Report (Stage 3)** | |
+| **Expected Learning Process** | |
+| **Permitted Role of AI** | |
+| **Human Pedagogical Responsibilities** | |
+| **Trade-Offs and Limitations** | |
+
+---
+
+## Appendix E. AI-Resilient Outcomes Matrix (Stage 5)
+
+| Outcome ID | Official Standard Link | Observable Learner Behavior (No Vague Verbs) | AI Boundary (`Disallowed` / `Constrained` / `Audited`) | Anti-Shortcut Verification Artifact |
+| :--- | :--- | :--- | :--- | :--- |
+| LO1 | | | | |
+| LO2 | | | | |
+| LO3 | | | | |
+
+---
+
+## Appendix F. Content Sequencing Map (Stage 6)
+
+| Order | Unit / Concept | Type (`Fact` / `Concept` / `Principle` / `Procedure`) | Prerequisite Dependencies | Est. Time (min) | Source Verification Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+
+---
+
+## Appendix G. Lesson & Activity Blueprint (Stage 7)
+
+| Phase | Time Box | Learner / Team Roles | Core Task & Cognitive Struggle | AI-Interaction Checkpoint / Rule | Scaffolds & Fading Plan | Required Output |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1. Entry Hook** | | | | | | |
+| **2. Guided Inquiry** | | | | | | |
+| **3. AI Checkpoint** | | | | | | |
+| **4. Synthesis Debrief** | | | | | | |
+
+---
+
+## Appendix H. Differentiation & Equity Addendum (Stage 8)
+
+| Verified Barrier (from Stage 3) | Affected Lesson Phase | Adaptive Alternative | Low-Tech / Offline Fallback | Preserved Core Outcome ID |
+| :--- | :--- | :--- | :--- | :--- |
+| Connectivity / Device Limit | | | | |
+| Prior Knowledge Variation | | | | |
+| Language / Accessibility Need | | | | |
+
+---
+
+## Appendix I. Assessment & Rubric Plan (Stage 9)
+
+### I.1. Assessment Alignment Matrix
+
+| Task ID | Format (`Formative` / `Summative`) | Linked Outcome ID(s) | Process vs. Product Weight | Anti-Automation Check |
+| :--- | :--- | :--- | :--- | :--- |
+| A1 | | | | |
+| A2 | | | | |
+
+### I.2. Analytic Rubric Template
+
+| Criterion | Exemplary (4) | Proficient (3) | Developing (2) | Beginning (1) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Conceptual Accuracy** | | | | |
+| **Evidence & Citation** | | | | |
+| **Critical Reasoning / Agency** | | | | |
+| **AI Audit Transparency** | | | | |
+
+---
+
+## Appendix J. Comparative Adjudication & Revision Log (Stage 10)
+
+Every critique item—whether from peers, student jury, or AI audit—must be verified against primary sources and assigned one of four formal decisions: **`Accept`**, **`Adapt`**, **`Reject`**, or **`Escalate`**.
+
+| Item ID | Source (`Peer` / `Jury` / `AI Audit`) | Critique or Hallucination Flag | Primary Source Verification | Decision (`Accept` / `Adapt` / `Reject` / `Escalate`) | Action Taken & Owner |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| R1 | | | | | |
+| R2 | | | | | |
+| R3 | | | | | |
+
+---
+
+## Appendix K. Final Release & Publication-Boundary Checklist (Stage 11)
+
+- [ ] **Reproducibility:** All Stages 1–10 artifacts are complete, cross-linked, and free of placeholder text.
+- [ ] **Citation & Versioning:** `CITATION.cff`, license metadata, and version changelog are updated.
+- [ ] **Epistemic Transparency:** Labels (*Implemented*, *Adapted*, *Retrospectively articulated*, *Proposed for future testing*) are intact.
+- [ ] **Privacy & Anonymization:** Zero student names, IDs, faces, or identifiable quotes remain in public files.
+- [ ] **Research Boundary:** No unpublished Q1 manuscript datasets, raw telemetry, or statistical tables are exposed in this release.
+- [ ] **Human Sign-Off:** Instructor final approval — Name: `__________________` | Date: `__________`
